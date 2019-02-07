@@ -50,6 +50,86 @@ Author : Leslie Cousineau, Nobuyasu Miura<br>
 Publisher : ASCE Publications, 01-Jan-1998<br>
 Pages : 130 <br>
 After a brief introduction to the history and development of construction robots in Japan, the bulk of this volume is devoted to case studies of various types of construction robots, including concrete finishing, spray painting, tile inspection, material handling, and fire proofing robots, as well as eight different construction automation systems currently in use. Finally, an evaluation of the affect of robots on productivity, work quality, and work conditions is included.<br><br>
+### 2. Existing solutions<br>
+1.Castle building by conventional method<br>
+2.Castle building by manual method<br>
+3.Castle building by 3D printing<br>
+4.Castle building by bricklayer machines<br>
+5.castle building by fastbrick robotics or construction robotics<br><br>
+
+
+### 3.DIY Projects<br>
+
+
+
+<br><br>
+
+### 4.components and their details :<dr>
+1}Arduino mega<br>
+Arduino Mega is specially designed for the projects requiring complex circuitry and more memory space. Most of the electronic projects can be done pretty well by other boards available in the market which make Arduino Mega uncommon for regular projects.  controlling more than one motors, because of its ability to store more instructions in the code memory and a number of I/O digital and analog pins.<br><br>
+2}IR sensor<br>
+Use it to connect Arduino Uno, Arduino Mega 2560, Arduino 101 or any board with the USB female A port of your computer. <br><br>
+
+
+3}30 rpm motor<br><br>
+30 Rpm dc geared motors for robotics applications. Very easy to use and available in size. Nut and threads on shaft to easily connect and internal threaded shaft for easily connecting it to wheel. Features 30rpm 12v dc motors with gearbox 6mm shaft diameter with internal hole 125gm weight stall torque = 2kgcm torque no-load current = 60 ma(max), load current = 300 ma standard (max). <br><br>
+4}two channel relay<br>
+This module contians two relays that are electrically isolated from the controlling input. The relays can be used to switch higher voltage and current loads than a microcontroller can traditionally accomplish.<br><br>
+
+
+5}10k potentiometer<br>
+A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider[1]. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.
+The measuring instrument called a potentiometer is essentially a voltage divider used for measuring electric potential(voltage); the component is an implementation of the same principle, hence its name.<br><br>
+6}breadboard 440 pts<br>
+A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread[citation needed]. [1] In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
+Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.<br><br>
+7}wire stripper<br>
+A wire stripper is a portable handheld tool used by workers, especially electricians, for removing the protective coating of an electric wire in order to replace or repair the wire. <br><br>
+8}stepper motor<br>
+A stepper motor is an electromechanical device it converts electrical power into mechanical power. Also it is a brushless, synchronous electric motor that can divide a full rotation into an expansive number of steps. The motor’s position can be controlled accurately without any feedback mechanism, as long as the motor is carefully sized to the application. Stepper motors are similar to switched reluctance motors.
+ Another way to say this is that the rotor will move precisely 15° for each pulse of electricity that the motor receives.<br><br>
+9}adapter
+•	Portable universal power adapter charger for tablet PC.<br><br>
+10}resistance box<br>
+ The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.
+The main advantage of the resistance box is that the variable resistances are available at one point. If any circuit requires variable resistances, then there is no need of replacing the resistor. The circuit is directly connected to the resistance box, and by changing the rotary switches, the variable resistances are obtained
+
+
+
+
+
+
+
+
+### 5.Table<br><br>
+|Sl.No|Components used|Mechanism|Links|
+|-----|---------------|---------|-----|
+|1|microcontoller|controlling application|https://www.elprocus.com/pick-n-place-robot/ |
+|2|DC Motor|converts electrical to mechanical energy|
+|3|Arduino uno R3 board|linking various electrical and mechanical system|https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/ |
+|4|Bluetooth Module|wireless control|https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/ |
+|5|Motor Driver|
+|6|Track belts|mobility|
+|7|wheels|For mobility|
+|8|Arm Gripper| | |https://www.edgefx.in/how-to-make-robotic-arm-along-working/ |
+|9|plastic base and structure|
+|10|Actuators like servo and stepper motors| |https://www.elprocus.com/pick-n-place-robot/ |
+|11|Controllers|controls the various parts based on sensor feedback| <br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### 6]. Direct solutions for the Need statement<br>
 1. **Robot Bricklayer**<br><br>
 ![a](https://vtv1.mediacdn.vn/thumb_w/650/2015/bricker-1435566867232.jpg)<br>
@@ -73,4 +153,13 @@ This industrial robot can improve production efficiency, we must control tact. I
 Fig.7.2 Builder robot<br><br>
 The Builder Robot is a complete mobile robotics platform and includes an arm with a gripper and an active vision system. These instructions describes the steps to but together the robot from 3D printed files. 
 The main parts of the builder robot are the sensory systems, locomotor systems, arm with gripper and the on-board computer running the Ikaros system (Balkenius, et al. 2010).
-Sensory Systems Each camera is mounted on a servo that allows it to move up or down. The robot can also measure the voltage and the current it uses. This can be used to estimate the power used by the robot at any time. In addition, all servos provides information about their current position, their temperature and other data.
+Sensory Systems Each camera is mounted on a servo that allows it to move up or down. The robot can also measure the voltage and the current it uses. This can be used to estimate the power used by the robot at any time. In addition, all servos provides information about their current position, their temperature and other data.<br><br>
+**References:**<br>
+[1]-http://castlestudiestrust.org/blog/wp-content<br>
+[2]-https://inhabitat.com/wp-content/blogs.dir<br>
+[3]-https://www4.alibris-static.com/castle<br>
+[4]-www.google.com<br>
+[5]-https://vtv1.mediacdn.vn/thumb_w/650/2015/bricker<br>
+[6]-https://www.sculpteo.com/blog/2018/02/14/3d-printed-house<br>
+[7]-https://www.granta-automation.co.uk/news/<br>
+[8]https://www.lucs.lu.se/wp-content/uploads/2014/10/Step<br>
