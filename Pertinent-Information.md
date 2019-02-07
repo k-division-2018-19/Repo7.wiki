@@ -18,22 +18,18 @@ Stone castles took years to construct depending on the overall size of the castl
 Fig.1.1 Castle construction [1]
 
 ### 2] YOUTUBE :-
-   1.https://youtu.be/Yj2zIm1S2VA<br>
+1. https://youtu.be/Yj2zIm1S2VA<br>
   The video explains how castles were built in ancient times, and what are  the some of techniques they used to build the castle. The conventional way of building uses the naturally available raw material. However this method was not that efficient , it might take a decade to complete the construction. <br><br>
-2.https://youtu.be/2-VR4IcDhX0<br>
- Discription : Meet the Semi-Automated Mason or SAM, a robot that is so good at building walls it could take over the construction industry. Created by New York-based company Construction Robotics, the brick-laying robot promises to both increase productivity while reducing overall labor costs.
-
-While the efficiency on construction sites has been stagnant in the last 20 to 30 years, manufacturing efficiency has increased significantly due to robotics and technology. Construction Robotics created SAM to solve that problem. SAM requires a human partner to smooth over the works, but the heavy lifting is left to the bot.
-
+2. https://youtu.be/2-VR4IcDhX0<br>
+ Description : Meet the Semi-Automated Mason or SAM, a robot that is so good at building walls it could take over the construction industry. Created by New York-based company Construction Robotics, the brick-laying robot promises to both increase productivity while reducing overall labor costs.
+While the efficiency on construction sites has been stagnant in the last 20 to 30 years, manufacturing efficiency has increased significantly due to robotics and technology. Construction Robotics created SAM to solve that problem. SAM requires a human partner to smooth over the works, but the heavy lifting is left to the bot.<br>
 The robot can lay bricks at least three times faster than humans – and it never gets tired or makes mistakes. VICE News went to a construction site in Virginia to see SAM at work<br><br>
-3.https://youtu.be/5bW1vuCgEaA<br>
- Information: In times of digitalization, high demand for affordable housing and the prevailing shortage of skilled workers, the construction industry is facing major challenges. Together with FBR, we want to develop solutions based on the pioneering Hadrian X technology, which allows housing construction projects to be executed faster and more cost-effectively. Alongside these advantages, the technology requires fewer resources and is less labor-intensive. This cooperation is a further step in our strategy to offer our customers innovative products, services and solutions
-
-This information implies we can easily build a house or a castle using robotics and machinery,which cost efficient as well as time saving. Essentially castle building robot is a pick and place robot that has been programmed to place the bloacks in a designed manner.<br>
+3. https://youtu.be/5bW1vuCgEaA<br>
+ Information: In times of digitalization, high demand for affordable housing and the prevailing shortage of skilled workers, the construction industry is facing major challenges. Together with FBR, we want to develop solutions based on the pioneering Hadrian X technology, which allows housing construction projects to be executed faster and more cost-effectively. Alongside these advantages, the technology requires fewer resources and is less labor-intensive. This cooperation is a further step in our strategy to offer our customers innovative products, services and solutions<br>
+This information implies we can easily build a house or a castle using robotics and machinery,which cost efficient as well as time saving. Essentially castle building robot is a pick and place robot that has been programmed to place the bloacks in a designed manner.<br><br>
 ![df](https://inhabitat.com/wp-content/blogs.dir/1/files/2016/07/Hadrian-X-brick-laying-robot-screenshot-1-889x352.jpg)<br>
-Fig.1.2 Fastbrick Robotics: Hadrian X Digital Construction System[2]<br>
-
-4.https://youtu.be/3LfzCV15mzM<br>
- Discription : Though small, slow and simple, robotic bricklayers designed by researchers at Harvard University can work without plans to build pre-designed structures. Instead of talking to one another, they all follow the same simple rules drawn up by a computer beforehand. Autonomous groups of robots could set up shelters in regions struck by earthquakes, build habitats under the sea, or on distant planets.This robot is able to build a castle.<br>
+Fig.1.2 Fastbrick Robotics: Hadrian X Digital Construction System[2]<br><br>
+4. https://youtu.be/3LfzCV15mzM<br>
+ Description : Though small, slow and simple, robotic bricklayers designed by researchers at Harvard University can work without plans to build pre-designed structures. Instead of talking to one another, they all follow the same simple rules drawn up by a computer beforehand. Autonomous groups of robots could set up shelters in regions struck by earthquakes, build habitats under the sea, or on distant planets.This robot is able to build a castle.<br><br>
  
                      
