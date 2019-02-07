@@ -50,3 +50,7 @@ Author : Leslie Cousineau, Nobuyasu Miura<br>
 Publisher : ASCE Publications, 01-Jan-1998<br>
 Pages : 130 <br>
 After a brief introduction to the history and development of construction robots in Japan, the bulk of this volume is devoted to case studies of various types of construction robots, including concrete finishing, spray painting, tile inspection, material handling, and fire proofing robots, as well as eight different construction automation systems currently in use. Finally, an evaluation of the affect of robots on productivity, work quality, and work conditions is included.
+### 7]. Observation : 
+1.**Robots used Load and Unload materials**<br>
+    Loading and unloading robot is an industrial robot. This helps in fast/bulk processing the beat, save labour costs, it helps in increasing the productivity<br>
+![g](https://camo.githubusercontent.com/cc1c0cee3765d7beab91d130f7d88919aa06fe95/68747470733a2f2f7777772e636f6f6c7468696e67732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30342f726967687468616e642d726f626f746963732d72696768747069636b2d726f626f742d61726d2d312e6a7067)
