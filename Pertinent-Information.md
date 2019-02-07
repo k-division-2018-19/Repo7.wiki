@@ -32,4 +32,13 @@ Fig.1.2 Fastbrick Robotics: Hadrian X Digital Construction System[2]<br><br>
 4. https://youtu.be/3LfzCV15mzM<br>
  Description : Though small, slow and simple, robotic bricklayers designed by researchers at Harvard University can work without plans to build pre-designed structures. Instead of talking to one another, they all follow the same simple rules drawn up by a computer beforehand. Autonomous groups of robots could set up shelters in regions struck by earthquakes, build habitats under the sea, or on distant planets.This robot is able to build a castle.<br><br>
  
-                     
+### **4]. Books And journals :**
+1. **Castle Builders: Approaches to Castle Design and Construction in the Middle Ages**<br><br>
+                                ![d](https://www4.alibris-static.com/castle-builders-approaches-to-castle-design-and-construction-in-the-middle-ages/isbn/9781781593356_l.jpg) <br>
+Fig.1.3 Castle Builders: <br> <br>  
+    Article Name : Castle designing<br>
+    Author Name  : Malcolm James Baillie-Hislop<br>
+    Hardcover: 232 pages<br>
+    Publisher: Pen and Sword (November 22, 2016)<br>
+    Language: English<br><br>
+In Castle Builders,  Malcolm Hislop looks at the hugely popular subject of castles from the unusual perspective of design and construction. In this general introduction to the subject, we discover something of the personalities behind their creation - the architects and craftsmen - and, furthermore, the techniques they employed, and how style and technology was disseminated. Castle Builders takes both a thematic and a chronological approach to the design and construction of castles, providing the reader with clear lines of development. Themes include earth, timber and stone construction techniques, the evolution of the great tower, the development of military engineering, the progression of domestic accommodation, and the degree to which aesthetics contributed to castle design.<br><br>
