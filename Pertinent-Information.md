@@ -28,14 +28,14 @@ The robot can lay bricks at least three times faster than humans – and it neve
  Information: In times of digitalization, high demand for affordable housing and the prevailing shortage of skilled workers, the construction industry is facing major challenges. Together with FBR, we want to develop solutions based on the pioneering Hadrian X technology, which allows housing construction projects to be executed faster and more cost-effectively. Alongside these advantages, the technology requires fewer resources and is less labor-intensive. This cooperation is a further step in our strategy to offer our customers innovative products, services and solutions<br>
 This information implies we can easily build a house or a castle using robotics and machinery,which cost efficient as well as time saving. Essentially castle building robot is a pick and place robot that has been programmed to place the bloacks in a designed manner.<br><br>
 ![df](https://inhabitat.com/wp-content/blogs.dir/1/files/2016/07/Hadrian-X-brick-laying-robot-screenshot-1-889x352.jpg)<br>
-Fig.1.2 Fastbrick Robotics: Hadrian X Digital Construction System[2]<br><br>
+Fig.1.2 Fastbrick Robotics[2]: Hadrian X Digital Construction System[2]<br><br>
 4. https://youtu.be/3LfzCV15mzM<br>
  Description : Though small, slow and simple, robotic bricklayers designed by researchers at Harvard University can work without plans to build pre-designed structures. Instead of talking to one another, they all follow the same simple rules drawn up by a computer beforehand. Autonomous groups of robots could set up shelters in regions struck by earthquakes, build habitats under the sea, or on distant planets.This robot is able to build a castle.<br><br>
  
 ### **4]. Books And journals :**
 1. **Castle Builders: Approaches to Castle Design and Construction in the Middle Ages**<br><br>
                                 ![d](https://www4.alibris-static.com/castle-builders-approaches-to-castle-design-and-construction-in-the-middle-ages/isbn/9781781593356_l.jpg) <br>
-Fig.1.3 Castle Builders: <br> <br>  
+Fig.1.3 Castle Builders[3]: <br> <br>  
     Article Name : Castle designing<br>
     Author Name  : Malcolm James Baillie-Hislop<br>
     Hardcover: 232 pages<br>
@@ -43,14 +43,34 @@ Fig.1.3 Castle Builders: <br> <br>
     Language: English<br><br>
 In Castle Builders,  Malcolm Hislop looks at the hugely popular subject of castles from the unusual perspective of design and construction. In this general introduction to the subject, we discover something of the personalities behind their creation - the architects and craftsmen - and, furthermore, the techniques they employed, and how style and technology was disseminated. Castle Builders takes both a thematic and a chronological approach to the design and construction of castles, providing the reader with clear lines of development. Themes include earth, timber and stone construction techniques, the evolution of the great tower, the development of military engineering, the progression of domestic accommodation, and the degree to which aesthetics contributed to castle design.<br><br>
 2. Construction Robots: The Search for New Building Technology in Japan<br>
-![g](https://books.google.co.in/books/content?id=cpe8lK1O4WQC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE71_Jv0YfVTRfmGYPr9Ai1Tz5acWQBn1if9SVtyc5JWRVOwtMkeWRRVy3nBhWllawaqijoy-J2rAF1_UTuQ7ySQx9g6MjYZCuFV30W90cSkB5vYD0X6AsMue3eSQ40cdvduzIuBk)<br><br>
+![g](https://books.google.co.in/books/content?id=cpe8lK1O4WQC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE71_Jv0YfVTRfmGYPr9Ai1Tz5acWQBn1if9SVtyc5JWRVOwtMkeWRRVy3nBhWllawaqijoy-J2rAF1_UTuQ7ySQx9g6MjYZCuFV30W90cSkB5vYD0X6AsMue3eSQ40cdvduzIuBk)<br>
 Fig.1.4 Construction Robots[4]<br><br>
 Article Name : Mechanisms in robots<br>
 Author : Leslie Cousineau, Nobuyasu Miura<br>
 Publisher : ASCE Publications, 01-Jan-1998<br>
 Pages : 130 <br>
-After a brief introduction to the history and development of construction robots in Japan, the bulk of this volume is devoted to case studies of various types of construction robots, including concrete finishing, spray painting, tile inspection, material handling, and fire proofing robots, as well as eight different construction automation systems currently in use. Finally, an evaluation of the affect of robots on productivity, work quality, and work conditions is included.
+After a brief introduction to the history and development of construction robots in Japan, the bulk of this volume is devoted to case studies of various types of construction robots, including concrete finishing, spray painting, tile inspection, material handling, and fire proofing robots, as well as eight different construction automation systems currently in use. Finally, an evaluation of the affect of robots on productivity, work quality, and work conditions is included.<br><br>
+### 6]. Direct solutions for the Need statement<br>
+1. **Robot Bricklayer**<br><br>
+![a](https://vtv1.mediacdn.vn/thumb_w/650/2015/bricker-1435566867232.jpg)<br>
+Fig.6.1 Robot bricklayer[5]<br><br>
+
+Robot bricklayer can build a whole house in two days An Australian engineer has built a robot that can build houses in two hours, and could work every day to build houses for people. Human housebuilders have to work for four to six weeks to put a house together, and have to take weekends and holidays. The robot can work much more quickly and doesn’t need to take breaks. Hadrian could take the jobs of human bricklayers. But its creator, Mark Pivac, told PerthNow that it was a response to the lack of available workers — the average age of the industry is getting much higher, and the robot might be able to fill some of that gap.<br><br>
+2. **By 3D Printing**<br>
+![h](http://image.ihexiang.com/html/image/ueditor/2016/06/29/1467168366221086486.png)<br>
+Fig.6.2 Building castle by 3D printing[6]<br><br>
+With a 3D printer, you only use the amount of material that you need for your construction project. It allows to avoid the waste of material.
+Moreover, this technique can help you reduce the tooling and labour costs. You only need a machine, and someone to program it.<br>
+
 ### 7]. Observation : 
 1.**Robots used Load and Unload materials**<br>
     Loading and unloading robot is an industrial robot. This helps in fast/bulk processing the beat, save labour costs, it helps in increasing the productivity<br>
-![g](https://camo.githubusercontent.com/cc1c0cee3765d7beab91d130f7d88919aa06fe95/68747470733a2f2f7777772e636f6f6c7468696e67732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30342f726967687468616e642d726f626f746963732d72696768747069636b2d726f626f742d61726d2d312e6a7067)
+![g](https://camo.githubusercontent.com/cc1c0cee3765d7beab91d130f7d88919aa06fe95/68747470733a2f2f7777772e636f6f6c7468696e67732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30342f726967687468616e642d726f626f746963732d72696768747069636b2d726f626f742d61726d2d312e6a7067)<br>
+Fig.7.1 Pick and place robot<br>
+This industrial robot can improve production efficiency, we must control tact. In addition to a fixed production cycle time cannot be increased, the automatic loading and unloading to replace the manual, so that you can control the tempo well, to avoid the influence due to human factors of tact generated, greatly improving production efficiency.<br><br>
+2. **Building the Builder Robot**<br><br>
+![d](https://www.lucs.lu.se/wp-content/uploads/2014/10/Step-39-297x300.jpg)<br>
+Fig.7.2 Builder robot<br><br>
+The Builder Robot is a complete mobile robotics platform and includes an arm with a gripper and an active vision system. These instructions describes the steps to but together the robot from 3D printed files. 
+The main parts of the builder robot are the sensory systems, locomotor systems, arm with gripper and the on-board computer running the Ikaros system (Balkenius, et al. 2010).
+Sensory Systems Each camera is mounted on a servo that allows it to move up or down. The robot can also measure the voltage and the current it uses. This can be used to estimate the power used by the robot at any time. In addition, all servos provides information about their current position, their temperature and other data.
