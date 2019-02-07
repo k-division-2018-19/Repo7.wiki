@@ -42,3 +42,11 @@ Fig.1.3 Castle Builders: <br> <br>
     Publisher: Pen and Sword (November 22, 2016)<br>
     Language: English<br><br>
 In Castle Builders,  Malcolm Hislop looks at the hugely popular subject of castles from the unusual perspective of design and construction. In this general introduction to the subject, we discover something of the personalities behind their creation - the architects and craftsmen - and, furthermore, the techniques they employed, and how style and technology was disseminated. Castle Builders takes both a thematic and a chronological approach to the design and construction of castles, providing the reader with clear lines of development. Themes include earth, timber and stone construction techniques, the evolution of the great tower, the development of military engineering, the progression of domestic accommodation, and the degree to which aesthetics contributed to castle design.<br><br>
+2. Construction Robots: The Search for New Building Technology in Japan<br>
+![g](https://books.google.co.in/books/content?id=cpe8lK1O4WQC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE71_Jv0YfVTRfmGYPr9Ai1Tz5acWQBn1if9SVtyc5JWRVOwtMkeWRRVy3nBhWllawaqijoy-J2rAF1_UTuQ7ySQx9g6MjYZCuFV30W90cSkB5vYD0X6AsMue3eSQ40cdvduzIuBk)<br><br>
+Fig.1.4 Construction Robots[4]<br><br>
+Article Name : Mechanisms in robots<br>
+Author : Leslie Cousineau, Nobuyasu Miura<br>
+Publisher : ASCE Publications, 01-Jan-1998<br>
+Pages : 130 <br>
+After a brief introduction to the history and development of construction robots in Japan, the bulk of this volume is devoted to case studies of various types of construction robots, including concrete finishing, spray painting, tile inspection, material handling, and fire proofing robots, as well as eight different construction automation systems currently in use. Finally, an evaluation of the affect of robots on productivity, work quality, and work conditions is included.
