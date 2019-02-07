@@ -155,11 +155,11 @@ The Builder Robot is a complete mobile robotics platform and includes an arm wit
 The main parts of the builder robot are the sensory systems, locomotor systems, arm with gripper and the on-board computer running the Ikaros system (Balkenius, et al. 2010).
 Sensory Systems Each camera is mounted on a servo that allows it to move up or down. The robot can also measure the voltage and the current it uses. This can be used to estimate the power used by the robot at any time. In addition, all servos provides information about their current position, their temperature and other data.<br><br>
 **References:**<br>
-[1]-http://castlestudiestrust.org/blog/wp-content<br>
-[2]-https://inhabitat.com/wp-content/blogs.dir<br>
-[3]-https://www4.alibris-static.com/castle<br>
+[1]-http://castlestudiestrust.org<br>
+[2]-https://inhabitat.com<br>
+[3]-https://www4.alibris-static.com<br>
 [4]-(www.google.com)<br>
-[5]-https://vtv1.mediacdn.vn/thumb_w/650/2015/bricker<br>
-[6]-https://www.sculpteo.com/blog/2018/02/14/3d-printed-house<br>
-[7]-https://www.granta-automation.co.uk/news/<br>
-[8]https://www.lucs.lu.se/wp-content/uploads/2014/10/Step<br>
+[5]-https://vtv1.mediacdn.vn<br>
+[6]-https://www.sculpteo.com<br>
+[7]-https://www.granta-automation.co.uk<br>
+[8]https://www.lucs.lu.se/<br>
