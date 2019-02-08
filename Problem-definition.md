@@ -68,17 +68,15 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * Robot cost must be below Rs.4000.<br><br>
 
 ### **Revised problem statement:version : 2**<br>
-**Design a castle building  robot for an upcoming project competition which is safe and stable , easily operable, and it should build a firm castle , also it should be portable.Robot must be able to handle  paper blocks of size 4cm*4cm whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.**<br><br>
+**Design a castle building robot for an upcoming project competition which is safe and stable ,should build a firm castle , easily operable & also it should be portable.Robot must be able to handle  paper blocks of size 4cm*4cm whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.**<br><br>
  
 ## 1.4 Establish functions
-* It should build castle according to users design.
 * It should move around easily to handle objects.
 * It should have fast average time setup.
-* It should be operable in both ways (automatic and manual)
 * The range of the control must be large.
-* It should alert the user once action completed.
+* The device is manually controlled by the user.
 
 ### **Revised Problem Statement:**<br>
-**"Design a castle building a robot for an upcoming project competition which is safe and stable , easily operable, and it should build a firm castle , also it should be portable.Robot must be able to handle different type of object like paper cups, lego blocks whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.the robot should move around easily to build a castle according to user's design.The building process should be quick and should be controllable in both ways(manual and automatic).And finally robot should alert the user once action is finished."**
+**"Design a castle building  robot for an upcoming project competition which is safe and stable ,should build a firm castle , easily operable, and also it should be portable.Robot must be able to handle  paper blocks of size 4cm*4cm whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.The robot should move around easily to build a castle according to user's wish.The building process should be quick and should be controlled manually .The control range must be large"**
 
 
