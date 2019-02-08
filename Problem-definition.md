@@ -22,7 +22,7 @@
 |--|----------------------|
 |2.|It should be user friendly ,safe and stable |
 |3.|In a Project competition|
-|4.|Manual and automatic control|
+|4.|Manual control|
 |5.|paper cups and lego blocks|
 |6.|10cm-25cm|
 |7.|20g-70g|
@@ -74,8 +74,8 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * The device is manually controlled by the user.
 * It should move around easily to handle objects.
 * It should have fast average time setup.
-* The robot must lift the blocks and place it according to the users desire.
-* The object picking arm of the robot should provide angular movement.
+* The robot must lift the blocks.
+* The robot should place blocks according to the users desire.
 * The range of the control must be large.<br>
 
 ### **Revised Problem Statement:**<br>
