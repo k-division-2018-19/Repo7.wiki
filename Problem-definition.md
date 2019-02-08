@@ -22,7 +22,7 @@
 |--|----------------------|
 |2.|It should be user friendly ,safe and stable |
 |3.|In a Project competition|
-|4.|Manual and automatic|
+|4.|Manual and automatic control|
 |5.|paper cups and lego blocks|
 |6.|10cm-25cm|
 |7.|20g-70g|
