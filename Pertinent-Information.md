@@ -59,7 +59,15 @@ After a brief introduction to the history and development of construction robots
 
 
 ### 3.DIY Projects<br>
+**1.mechatronics.com**<br>
+**1.Arduino Robot**<br>
+https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/<br>
+When it comes to automated manufacturing, robot  play big role with so many applications. They are often used for welding, assembling, packing, painting, pick and place tasks and much more. This Arduino project is actually a robot made out of 3D printed parts, servo motors joints and controlled using an Arduino Nano. What’s even cooler we can control the robot arm wirelessly via a smartphone and a custom build Android application.
+The robot  has 5 degrees of freedom, so we need 5 servo motors, plus an additional servo for the gripper mechanism. For the communication with the smartphone we use the HC-05 Bluetooth module.<br><br>
 
+**2.Hand Motion Controlled Robot**<br>
+https://nevonprojects.com/wp-content/uploads/2015/08/Hand-Motion-Robotic-Arm-.jpg<br>
+This system allows controlling a robot by hand movements. This system uses RF receiver which is interfaced to the 8051 microcontroller which controls the driver IC which is responsible to control the movement. The transmitter circuit consists of an accelerometer sensor which is interfaced to the atmega microcontroller. The transmitter circuit sends commands to the receiver circuit. This commands indicates whether to move the robot in upward or downward direction or whether the commands indicates to grip an object or release it.
 
 
 <br><br>
