@@ -64,7 +64,7 @@ After a brief introduction to the history and development of construction robots
 
 <br><br>
 
-### 4.components and their details :<dr>
+### 4.Components and their details :<dr>
 1}Arduino mega<br>
 Arduino Mega is specially designed for the projects requiring complex circuitry and more memory space. Most of the electronic projects can be done pretty well by other boards available in the market which make Arduino Mega uncommon for regular projects.  controlling more than one motors, because of its ability to store more instructions in the code memory and a number of I/O digital and analog pins.<br><br>
 2}IR sensor<br>
@@ -105,16 +105,16 @@ The main advantage of the resistance box is that the variable resistances are av
 |Sl.No|Components used|Mechanism|Links|
 |-----|---------------|---------|-----|
 |1|microcontoller|controlling application|https://www.elprocus.com/pick-n-place-robot/ |
-|2|DC Motor|converts electrical to mechanical energy|
-|3|Arduino uno R3 board|linking various electrical and mechanical system|https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/ |
-|4|Bluetooth Module|wireless control|https://www.instructables.com/id/Arduino-Pick-N-Place-Android-Robot/ |
-|5|Motor Driver|
+|2|DC Motor|converts electrical to mechanical energy|https://en.wikipedia.org/wiki/DC_motor
+|3|Arduino mega|linking various electrical and mechanical system|https://www.instructables.com/id/Arduino-Mega-Intro/ |
+|4|Bluetooth Module|wireless control|https://www.allaboutcircuits.com/projects/control-an-arduino-using-your-phone/ |
+|5|Motor Driver| A motor driver is an integrated circuit chip which is usually used to control motors in autonomous robots. Motor driver act as an interface between Arduino and the motors .  |https://www.instructables.com/id/How-to-use-the-L298-Motor-Driver-Module-Arduino-Tu/
 |6|Track belts|mobility|
 |7|wheels|For mobility|
-|8|Arm Gripper| | |https://www.edgefx.in/how-to-make-robotic-arm-along-working/ |
+|8|Arm Gripper| To hold the objects |https://www.instructables.com/id/Making-a-Suitable-Gripper-for-Robotic-Arm/ |
 |9|plastic base and structure|
-|10|Actuators like servo and stepper motors| |https://www.elprocus.com/pick-n-place-robot/ |
-|11|Controllers|controls the various parts based on sensor feedback| <br>
+|10|Actuators like servo and stepper motors| To provide angular movements by electromagnetic attraction and repulsion|https://www.elprocus.com/pick-n-place-robot/ |
+|11|Controllers|controls the various parts based on sensor feedback|https://www.allaboutcircuits.com/projects/reading-sensors-with-an-arduino/| <br>
 
 
 
@@ -154,6 +154,18 @@ Fig.7.2 Builder robot<br><br>
 The Builder Robot is a complete mobile robotics platform and includes an arm with a gripper and an active vision system. These instructions describes the steps to but together the robot from 3D printed files. 
 The main parts of the builder robot are the sensory systems, locomotor systems, arm with gripper and the on-board computer running the Ikaros system (Balkenius, et al. 2010).
 Sensory Systems Each camera is mounted on a servo that allows it to move up or down. The robot can also measure the voltage and the current it uses. This can be used to estimate the power used by the robot at any time. In addition, all servos provides information about their current position, their temperature and other data.<br><br>
+### 8]. Cost estimation: <br>
+ Perth-based Fastbrick Robotics says its one-armed bricklaying robot will cost about $2 million when it goes into full production.
+The company, in an investor presentation released today, says it hopes to be supplying customers with Hadrian X machines, the commercial version of the prototype, in 2019.
+“Fastbrick Robotics plans to scale the construction of Hadrian X with the assistance of well established and recognised global manufacturers,” the company said.
+“The unit price of $2 million per Hadrian X unit offers a very high return on investment, giving business a very strong case for these machines.”[12]
+Delivery of the first commercial Hadrian X unit, mounted on a truck with a 30 metre boom robotic arm, is due this year.
+In the December quarter, ethical fund Hunter Hall made a $8 million investment in Fastbrick, giving it a 17.2% holding.<br>
+Building a builder robot costs approximately  £3000.[13]<br><br>
+
+
+
+
 **References:**<br>
 [1]-http://castlestudiestrust.org<br>
 [2]-https://inhabitat.com<br>
@@ -166,3 +178,5 @@ Sensory Systems Each camera is mounted on a servo that allows it to move up or d
 [9]-(www.instructables.com)<br>
 [10]-(www.arduino.com)<br>
 [11]-(www.madehow.com)<br>
+[12]-(https://www.businessinsider.com.au/fastbrick-robotics-has-put-a-2-million-price-tag-on-its-one-armed-robot-bricklayer-2017-2)<br>
+[13]-(https://www.instructables.com/id/Building-the-Builder-Robot/)<br>
