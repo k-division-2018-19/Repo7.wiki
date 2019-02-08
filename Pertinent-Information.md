@@ -42,7 +42,7 @@ Fig.1.3 Castle Builders[3]: <br> <br>
     Publisher: Pen and Sword (November 22, 2016)<br>
     Language: English<br><br>
 In Castle Builders,  Malcolm Hislop looks at the hugely popular subject of castles from the unusual perspective of design and construction. In this general introduction to the subject, we discover something of the personalities behind their creation - the architects and craftsmen - and, furthermore, the techniques they employed, and how style and technology was disseminated. Castle Builders takes both a thematic and a chronological approach to the design and construction of castles, providing the reader with clear lines of development. Themes include earth, timber and stone construction techniques, the evolution of the great tower, the development of military engineering, the progression of domestic accommodation, and the degree to which aesthetics contributed to castle design.<br><br>
-2. Construction Robots: The Search for New Building Technology in Japan<br>
+2. **Construction Robots: The Search for New Building Technology in Japan**<br>
 ![g](https://books.google.co.in/books/content?id=cpe8lK1O4WQC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE71_Jv0YfVTRfmGYPr9Ai1Tz5acWQBn1if9SVtyc5JWRVOwtMkeWRRVy3nBhWllawaqijoy-J2rAF1_UTuQ7ySQx9g6MjYZCuFV30W90cSkB5vYD0X6AsMue3eSQ40cdvduzIuBk)<br>
 Fig.1.4 Construction Robots[4]<br><br>
 Article Name : Mechanisms in robots<br>
@@ -65,32 +65,32 @@ After a brief introduction to the history and development of construction robots
 <br><br>
 
 ### 4.Components and their details :<dr>
-1}Arduino mega<br>
+**1}Arduino mega**<br>
 Arduino Mega is specially designed for the projects requiring complex circuitry and more memory space. Most of the electronic projects can be done pretty well by other boards available in the market which make Arduino Mega uncommon for regular projects.  controlling more than one motors, because of its ability to store more instructions in the code memory and a number of I/O digital and analog pins.<br><br>
-2}IR sensor<br>
+**2}IR sensor**<br>
 Use it to connect Arduino Uno, Arduino Mega 2560, Arduino 101 or any board with the USB female A port of your computer. <br><br>
 
 
-3}30 rpm motor<br><br>
+**3}30 rpm motor**<br><br>
 30 Rpm dc geared motors for robotics applications. Very easy to use and available in size. Nut and threads on shaft to easily connect and internal threaded shaft for easily connecting it to wheel. Features 30rpm 12v dc motors with gearbox 6mm shaft diameter with internal hole 125gm weight stall torque = 2kgcm torque no-load current = 60 ma(max), load current = 300 ma standard (max). <br><br>
-4}two channel relay<br>
+**4}two channel relay**<br>
 This module contians two relays that are electrically isolated from the controlling input. The relays can be used to switch higher voltage and current loads than a microcontroller can traditionally accomplish.<br><br>
 
 
-5}10k potentiometer<br>
+**5}10k potentiometer**<br>
 A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider[1]. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.
 The measuring instrument called a potentiometer is essentially a voltage divider used for measuring electric potential(voltage); the component is an implementation of the same principle, hence its name.<br><br>
-6}breadboard 440 pts<br>
+**6}breadboard 440 pts**<br>
 A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread[citation needed]. [1] In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
 Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.<br><br>
-7}wire stripper<br>
+**7}wire stripper**<br>
 A wire stripper is a portable handheld tool used by workers, especially electricians, for removing the protective coating of an electric wire in order to replace or repair the wire. <br><br>
-8}stepper motor<br>
+**8}stepper motor**<br>
 A stepper motor is an electromechanical device it converts electrical power into mechanical power. Also it is a brushless, synchronous electric motor that can divide a full rotation into an expansive number of steps. The motor’s position can be controlled accurately without any feedback mechanism, as long as the motor is carefully sized to the application. Stepper motors are similar to switched reluctance motors.
  Another way to say this is that the rotor will move precisely 15° for each pulse of electricity that the motor receives.<br><br>
-9}adapter
-•	Portable universal power adapter charger for tablet PC.<br><br>
-10}resistance box<br>
+**9}adapter**<br>
+•	It supplies required voltage.<br><br>
+**10}resistance box**<br>
  The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.
 The main advantage of the resistance box is that the variable resistances are available at one point. If any circuit requires variable resistances, then there is no need of replacing the resistor. The circuit is directly connected to the resistance box, and by changing the rotary switches, the variable resistances are obtained
 
