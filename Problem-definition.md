@@ -38,7 +38,7 @@
 |Sl.No.|Objectives|
 |------|----------|
 |01|Robot must be user friendly|
-|02|Robot must be operable in any kind of environment.|
+|02|Robot must be portable and stable.|
 |03|Robot must be able to handle the lego blocks or paper blocks safely.|
 |04|Robot should be movable and should construct a firm castle|
 
