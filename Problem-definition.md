@@ -48,16 +48,16 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |Objectives|User friendly|Portable|Safety & Stable|constructing a firm castle|Score|
 |----------|----------------------|----------------|--------------|------------------|-----|
-|User friendly|*****|1|1|0|2|
+|User friendly|*****|1|0|0|1|
 |Portable|0|*****|0|0|0|
 |Safety & Stable|1|1|*****|1|3|
-|constructing a firm castle|0|1|0|****|1|
+|constructing a firm castle|1|1|0|****|2|
 
 ***
 ### **Prioritized objectives list:** <br>
 1.Safety & Stable<br>
-2.User friendly<br>
-3.Constructing a firm castle<br>
+2.Constructing a firm castle<br>
+3.User friendly<br>
 4.Portable<br><br>
 ### **Problem definition version 1 :**<br>
 **Design a castle building a robot for an upcoming project competition which is safe and stable , easily operable, and it should build a firm castle , also it should be portable.**<br><br>
