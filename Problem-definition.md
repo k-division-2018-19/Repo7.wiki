@@ -44,4 +44,14 @@ Priority among various objectives is set through a technique called Pair-wise Co
 3.Constructing a firm castle<br>
 4.Portable<br><br>
 ### **Problem definition version 1 :**<br>
-**Design a castle building a robot for an upcoming project competition which is safe and stable , easily operable, and it should build a firm castle , also it should be portable.**
+**Design a castle building a robot for an upcoming project competition which is safe and stable , easily operable, and it should build a firm castle , also it should be portable.**<br><br>
+### 1.3 Identify Constraints
+* Robot cost must be below Rs.4000.
+* Its should lift 20g-50g weight.
+* It should handle different types of objects-paper cups,lego blocks,etc.
+* the weight of the robot must be below 5-7 kg. <br><br>
+
+**Revised problem statement:version : 2**<br>
+###**Design a castle building a robot for an upcoming project competition which is safe and stable , easily operable, and it should build a firm castle , also it should be portable.Robot must be able to handle different type of object like paper cups, lego blocks whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.**<br><br>
+ 
+***
