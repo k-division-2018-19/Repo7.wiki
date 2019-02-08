@@ -74,9 +74,11 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * The device is manually controlled by the user.
 * It should move around easily to handle objects.
 * It should have fast average time setup.
+* The robot must lift the blocks and place it according to the users desire.
+* The object picking arm of the robot should provide angular movement.
 * The range of the control must be large.<br>
 
 ### **Revised Problem Statement:**<br>
-**"Design a castle building  robot for an upcoming project competition which is safe and stable ,should build a firm castle , easily operable, and also it should be portable.Robot must be able to handle  paper blocks of size 4cm*4cm whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.The robot should move around easily to build a castle according to user's wish.The building process should be quick and should be controlled manually .The control range must be large"**
+**"Design a castle building  robot for an upcoming project competition which is safe and stable ,should build a firm castle , easily operable, and also it should be portable.Robot must be able to handle  paper blocks of size 4cm*4cm whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.The robot should move around easily to build a castle according to user's wish.The building process should be quick and should be controlled manually .The control range must be large.The robot must lift the blocks and place it according to the users desire.The object picking arm of the robot should provide angular movement"**
 
 
