@@ -76,7 +76,6 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * It should have fast average time setup.
 * It should be operable in both ways (automatic and manual)
 * The range of the control must be large.
-* It should work in various environment condition.
 * It should alert the user once action completed.
 
 ### **Revised Problem Statement:**<br>
