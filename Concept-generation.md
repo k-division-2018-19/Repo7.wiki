@@ -16,3 +16,4 @@
 |Command (instruction)|Movement and pick and place action|
 |Blocks|Desired castle|<br><br>
 ### Black  Box representation<br>
+![screenshot 25](https://user-images.githubusercontent.com/47112955/52899388-7cba6780-320f-11e9-8159-6121a96fc1ee.png)
