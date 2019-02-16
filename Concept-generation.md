@@ -8,5 +8,10 @@
 * The robot should place blocks according to the users desire.
 * The range of the control must be large.
 * It should turn off automatically when it is not in use<br><br>
- ## Glass Box
-![screenshot 21](https://user-images.githubusercontent.com/42489856/45348836-4e37c100-b5cd-11e8-81f9-f958858bdef4.png)
+
+### Inputs,Outputs of the system . <br>
+|Inputs|Outputs|
+|-------|------|
+|Electrical energy|Mechanical Energy|
+|Command (instruction)|Movement and pick and place action|
+|Blocks|Placing the blocks|<br>
