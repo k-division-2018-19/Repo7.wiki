@@ -18,5 +18,5 @@
 * The robot must lift the blocks.
 * The robot should place blocks according to the users desire.
 * It should turn off automatically when it is not in use.
-* It should sense the obstacles.
+* It should sense the obstacles as well as blocks.
 * Notify the user.<br><br>
