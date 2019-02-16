@@ -1,4 +1,5 @@
 # Problem definition<br><br>
+1.**Designers :** Praveen Naik,Ncp Nikhil,Prajna,Praveen Desai
 ### Question to be asked to the client<br><br>
 
 | Questions such as|This question helps the designer to|
@@ -81,8 +82,9 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * It should have fast average time setup.
 * The robot must lift the blocks.
 * The robot should place blocks according to the users desire.
-* The range of the control must be large.
-* It should turn off automatically when it is not in use.<br>
+* It should turn off automatically when it is not in use.
+* It should sense the obstacles.
+* Notify the user.<br>
 
 ### **Revised Problem Statement:**<br>
 **"Design a castle building  robot for an upcoming project competition which is safe and stable ,should build a firm castle , easily operable, and also it should be portable.Robot must be able to handle blocks of size 4cm*4cm whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.Robot should build castle upto height 18cm .The robot should move around easily to build a castle according to user's wish.The building process should be quick and should be controlled manually .The control range must be large.The robot must lift the blocks and place it according to the users desire.It should turn off automatically when it is not in use"**
