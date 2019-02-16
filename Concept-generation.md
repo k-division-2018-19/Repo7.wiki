@@ -14,4 +14,5 @@
 |-------|------|
 |Electrical energy|Mechanical Energy|
 |Command (instruction)|Movement and pick and place action|
-|Blocks|Placing the blocks|<br>
+|Blocks|Desired castle|<br><br>
+### Black  Box representation<br>
