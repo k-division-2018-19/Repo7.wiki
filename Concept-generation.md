@@ -17,5 +17,6 @@
 * It should have fast average time setup.
 * The robot must lift the blocks.
 * The robot should place blocks according to the users desire.
-* The range of the control must be large.
-* It should turn off automatically when it is not in use.<br><br>
+* It should turn off automatically when it is not in use.
+* It should sense the obstacles.
+* Notify the user.<br><br>
