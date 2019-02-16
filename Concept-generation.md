@@ -1,13 +1,7 @@
 # Concept generation
 ### **Problem Definition:**<br>
 **"Design a castle building  robot for an upcoming project competition which is safe and stable ,should build a firm castle , easily operable, and also it should be portable.Robot must be able to handle blocks of size 4cm*4cm whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.Robot should build castle upto height 18cm .The robot should move around easily to build a castle according to user's wish.The building process should be quick and should be controlled manually .The control range must be large.The robot must lift the blocks and place it according to the users desire.It should turn off automatically when it is not in use"**<br><br>
-* The device is manually controlled by the user.
-* It should move around easily to handle objects.
-* It should have fast average time setup.
-* The robot must lift the blocks.
-* The robot should place blocks according to the users desire.
-* The range of the control must be large.
-* It should turn off automatically when it is not in use<br><br>
+
 
 ### Inputs,Outputs of the system . <br>
 |Inputs|Outputs|
@@ -16,4 +10,12 @@
 |Command (instruction)|Movement and pick and place action|
 |Blocks|Desired castle|<br><br>
 ### Black  Box representation<br>
-![screenshot 25](https://user-images.githubusercontent.com/47112955/52899388-7cba6780-320f-11e9-8159-6121a96fc1ee.png)
+![screenshot 25](https://user-images.githubusercontent.com/47112955/52899388-7cba6780-320f-11e9-8159-6121a96fc1ee.png)<br><br>
+### Functions of the system:<br>
+* The device is manually controlled by the user.
+* It should move around easily to handle objects.
+* It should have fast average time setup.
+* The robot must lift the blocks.
+* The robot should place blocks according to the users desire.
+* The range of the control must be large.
+* It should turn off automatically when it is not in use<br><br>
