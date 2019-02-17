@@ -21,6 +21,9 @@
 * It should sense the obstacles as well as blocks.
 * Notify the user.<br><br>
 ### The main 3 functions : 
-*Activating the robot <br>
-*Picking the blocks<br>
-*Placing the blocks<br>
+* Activating the robot <br>
+* Picking the blocks<br>
+* Placing the blocks<br>
+<br>
+### Functional Tree : 
+
