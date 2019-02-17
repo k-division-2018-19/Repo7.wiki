@@ -29,3 +29,15 @@
 ### Glass Box Representation : <br>
 ![screenshot 30](https://user-images.githubusercontent.com/47112955/52915418-e57e0e80-32f9-11e9-9bee-473688e30250.png)
 
+## Morphological chart
+
+|Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|----|--------|-----|-----|-----|-------|
+|1   |Switch ON or OFF the robot|Remote|Buttons/switch|Auto timer||
+|2   |Picking and placing the block |Fork lift|Grippers|Rack and pinion|conveyor belt|
+|3   |Sensors|ultrasonic|laser detection|Sound detection|
+|4   |Indication|LED|Buzzer|Voice|Display|
+|5   |Movement|Wheel|||
+|6|Controller|remote|mobile|laptop|joystick|
+|7|Communicating|Wi-Fi|Bluetooth|Wire|Signals|
+<br>
