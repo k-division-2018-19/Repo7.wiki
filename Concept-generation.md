@@ -20,3 +20,7 @@
 * It should turn off automatically when it is not in use.
 * It should sense the obstacles as well as blocks.
 * Notify the user.<br><br>
+### The main 3 functions : 
+*Activating the robot <br>
+*Picking the blocks<br>
+*Placing the blocks<br>
