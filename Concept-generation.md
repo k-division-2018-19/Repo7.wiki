@@ -55,4 +55,4 @@
 ![new doc 2018-09-08 08 33 01_4](https://user-images.githubusercontent.com/42489856/45250096-179e4400-b34a-11e8-80bd-9a3ef92197dd.jpg)
 
 ### Design idea 4
-![new doc 2018-09-08 08 33 01_2](https://user-images.githubusercontent.com/42519447/45250121-8d0a1480-b34a-11e8-9ab3-ed5fb281d0c0.jpg)
+![screenshot 32 _li](https://user-images.githubusercontent.com/47112955/52965377-a8358180-33ca-11e9-9053-58b050a7e383.jpg)
