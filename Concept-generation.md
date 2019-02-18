@@ -40,3 +40,19 @@
 |6|Controller|remote|mobile|laptop|joystick|
 |7|Communicating|Wi-Fi|Bluetooth|Wire|Signals|
 <br>
+## **Designs**<br>
+
+
+### Design idea 1
+
+
+
+### Design idea 2
+
+
+
+### Design idea 3
+![new doc 2018-09-08 08 33 01_4](https://user-images.githubusercontent.com/42489856/45250096-179e4400-b34a-11e8-80bd-9a3ef92197dd.jpg)
+
+### Design idea 4
+![new doc 2018-09-08 08 33 01_2](https://user-images.githubusercontent.com/42519447/45250121-8d0a1480-b34a-11e8-9ab3-ed5fb281d0c0.jpg)
