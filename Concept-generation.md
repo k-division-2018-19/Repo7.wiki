@@ -33,10 +33,10 @@
 |Sl.no|Function|Mean 1|Mean 2|Mean 3|Mean 4|
 |----|--------|-----|-----|-----|-------|
 |1   |Switch ON or OFF the robot|Remote|Buttons/switch|Auto timer||
-|2   |Picking and placing the block |Fork lift|Grippers|Rack and pinion|conveyor belt|
-|3   |Sensors|ultrasonic|laser detection|Sound detection|
+|2   |Picking and placing the block |Fork lift|Grippers|Rack and pinion|robotic arm|
+|3   |Sensors|ultrasonic|laser detection|IR sensor|
 |4   |Indication|LED|Buzzer|Voice|Display|
-|5   |Movement|Wheel|||
+|5   |Movement|Wheel|roller|caterpillar track|
 |6|Controller|remote|mobile|laptop|joystick|
 |7|Communicating|Wi-Fi|Bluetooth|Wire|Signals|
 <br>
