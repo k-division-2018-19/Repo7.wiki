@@ -10,20 +10,19 @@
 |Command (instruction)|Movement and pick and place action|
 |Blocks|Desired castle|<br><br>
 ### Black  Box representation<br>
-![screenshot 25](https://user-images.githubusercontent.com/47112955/52899388-7cba6780-320f-11e9-8159-6121a96fc1ee.png)<br><br>
-### Functions of the system:<br>
-* The device is manually controlled by the user.
-* It should move around easily to handle objects.
-* It should have fast average time setup.
-* The robot must lift the blocks.
-* The robot should place blocks according to the users desire.
-* It should turn off automatically when it is not in use.
-* It should sense the obstacles as well as blocks.
-* Notify the user.<br><br>
-### The main 3 functions : 
-* Activating the robot <br>
-* Picking the blocks<br>
-* Placing the blocks<br><br>
+![screenshot 25](https://user-images.githubusercontent.com/47112955/52899388-7cba6780-320f-11e9-8159-6121a96fc1ee.png)<br>
+
+|User actions|System action|
+|-------------------------|------------------------------------|
+|Switching ON the power button| * Take power supply from the source|
+|                             | * Indication |
+|Moving the robot towards the block| * Move as the instructions given|
+| |* sensing the block and indication|
+|Picking the object through remote control| Pick as the instructions given|
+|Moving the robot towards the required area|Move as the instructions given while holding the block|
+|Placing the block|Place the block in required area|
+|Switching OFF the power button|Stop taking power supply|
+|                              |Indication|<br><br>
 ### Functional Tree<br>
 ![screenshot 28](https://user-images.githubusercontent.com/47112955/52914749-2bcf6f80-32f2-11e9-9ac9-c2ddbc7f0e19.png)
 ### Glass Box Representation : <br>
