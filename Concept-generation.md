@@ -27,7 +27,7 @@
 ![screenshot 28](https://user-images.githubusercontent.com/47112955/52914749-2bcf6f80-32f2-11e9-9ac9-c2ddbc7f0e19.png)
 ### Glass Box Representation : <br>
 
-![img_20190219_113430](https://user-images.githubusercontent.com/47112955/53000058-7285ac80-344d-11e9-8e55-959a656b61e2.jpg)
+![screenshot 34](https://user-images.githubusercontent.com/47112955/53000576-bc22c700-344e-11e9-9b30-8491bebaadfc.png)
 
 
 ## Morphological chart
