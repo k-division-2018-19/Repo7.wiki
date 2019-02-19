@@ -54,7 +54,9 @@
 
 
 ### Design idea 3
-![img_20190219_113421](https://user-images.githubusercontent.com/47112955/52999304-6b5d9f00-344b-11e9-9831-4a1d8d1ffa00.jpg)
+
+![img_20190219_113421](https://user-images.githubusercontent.com/47112955/52999965-32262e80-344d-11e9-830b-30fe700e7329.jpg)
+
 
 
 ### Design idea 4
