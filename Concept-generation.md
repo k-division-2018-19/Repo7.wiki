@@ -58,4 +58,4 @@
 
 
 ### Design idea 4
-![screenshot 32 _li](https://user-images.githubusercontent.com/47112955/52965377-a8358180-33ca-11e9-9053-58b050a7e383.jpg)
+![img_20190219_113430](https://user-images.githubusercontent.com/47112955/52999367-9811b680-344b-11e9-985d-ffd699079678.jpg)
