@@ -54,7 +54,8 @@
 
 
 ### Design idea 3
-![new doc 2018-09-08 08 33 01_4](https://user-images.githubusercontent.com/42489856/45250096-179e4400-b34a-11e8-80bd-9a3ef92197dd.jpg)
+![img_20190219_113421](https://user-images.githubusercontent.com/47112955/52999304-6b5d9f00-344b-11e9-9831-4a1d8d1ffa00.jpg)
+
 
 ### Design idea 4
 ![screenshot 32 _li](https://user-images.githubusercontent.com/47112955/52965377-a8358180-33ca-11e9-9053-58b050a7e383.jpg)
