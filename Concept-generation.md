@@ -60,6 +60,7 @@
 
 
 ### Design idea 4
-![img_20190219_113430](https://user-images.githubusercontent.com/47112955/52999367-9811b680-344b-11e9-985d-ffd699079678.jpg)
-### Design idea 5
+![img_20190219_113430](https://user-images.githubusercontent.com/47112955/53000058-7285ac80-344d-11e9-8e55-959a656b61e2.jpg)
+
+### Design idea 
 ![img_20190219_113444](https://user-images.githubusercontent.com/47112955/52999439-c394a100-344b-11e9-95c3-9980e2300984.jpg)
