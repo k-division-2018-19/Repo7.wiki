@@ -67,4 +67,5 @@
 ![img_20190219_113430](https://user-images.githubusercontent.com/47112955/53000058-7285ac80-344d-11e9-8e55-959a656b61e2.jpg)
 
 ### Design idea 
-![img_20190219_113444](https://user-images.githubusercontent.com/47112955/52999439-c394a100-344b-11e9-95c3-9980e2300984.jpg)
+
+![20190219_141742](https://user-images.githubusercontent.com/47112955/53002673-3d7c5880-3453-11e9-9132-89662d12c3ca.jpg)
