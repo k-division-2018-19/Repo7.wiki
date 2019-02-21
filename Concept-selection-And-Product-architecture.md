@@ -126,3 +126,19 @@
 *Power is supported to sensing unit for its working.
 
 *Proper data input is provided from sensor to pick & place unit.
+
+3.Pick & Place unit
+
+|Pick & Place Unit | Interactions| Power Unit| Sensing Unit|
+|------------------|-------------|-----------|-------------|
+||Material|No|Yes|
+||Energy|Yes|Yes|
+||Data|No|Yes|
+||spatial|No|No|
+
+# Justification:
+
+*As the sensor sense the object the pick & place unit picks it to required area.
+*As the system begins to start it acquires power requirement from power supply unit.
+*Power supply is needed for both pick & place unit and sensing unit to operate.
+*Data is sent from sensing unit to system.
