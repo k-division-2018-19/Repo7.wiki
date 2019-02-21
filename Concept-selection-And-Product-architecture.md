@@ -145,3 +145,7 @@
 *Power supply is needed for both pick & place unit and sensing unit to operate.
 
 *Data is sent from sensing unit to system.
+
+# FUNCTIONAL TREE VS COMPONENT HIERARCHY
+
+# FUNCTIONAL TREE
