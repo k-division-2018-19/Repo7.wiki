@@ -94,7 +94,9 @@
 
 # Interaction Details
 1. Power Unit
+
 |Power unit|Interactions|Sensing Unit|Pick & Place Unit|
+|----------|------------|------------|-----------------|
 ||Material|No|No|
 ||Energy|Yes|Yes|
 ||Data|No|No|
