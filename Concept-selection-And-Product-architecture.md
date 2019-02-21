@@ -79,3 +79,8 @@
 | |Constructing a firm castle|--|It won't be able to build castle of big height and can disturb the blocks while placing another block.|
 | |portability|-|It has caterpillar mechanism for moving which is slow and weight would be bit high .|
 ||User friendly|--|it don't have 360 rotation and controlling the caterpillar track and gripper is quite difficult.|
+
+
+
+
+![Clustering](https://user-images.githubusercontent.com/47082801/53184129-846c7880-3622-11e9-8ab9-ca6bb8f166aa.pngv)
