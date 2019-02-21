@@ -84,3 +84,11 @@
 
 
 ![Clustering](https://user-images.githubusercontent.com/47082801/53184129-846c7880-3622-11e9-8ab9-ca6bb8f166aa.png)
+
+
+
+# Identified Sub Systems
+1. Power Unit
+2. Sensing Unit
+3. Pick & Place Unit
+
