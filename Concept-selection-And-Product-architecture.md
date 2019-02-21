@@ -139,6 +139,9 @@
 # Justification:
 
 *As the sensor sense the object the pick & place unit picks it to required area.
+
 *As the system begins to start it acquires power requirement from power supply unit.
+
 *Power supply is needed for both pick & place unit and sensing unit to operate.
+
 *Data is sent from sensing unit to system.
