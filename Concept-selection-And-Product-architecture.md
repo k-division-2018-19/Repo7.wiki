@@ -102,7 +102,7 @@
 ||Data|No|No|
 ||Spatial|No|Yes|
 
-#Justification
+# Justification
 
 *There is flow of power to the sensing unit for functioning.
 
