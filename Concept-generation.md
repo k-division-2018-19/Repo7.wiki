@@ -67,4 +67,4 @@
 
 ### Design idea 
 
-![20190219_141742](https://user-images.githubusercontent.com/47112955/53002673-3d7c5880-3453-11e9-9132-89662d12c3ca.jpg)
+![whatsapp image 2019-02-19 at 3 19 29 pm](https://user-images.githubusercontent.com/47112955/53143748-61f54380-35bf-11e9-8d76-54a65d795371.jpeg)
