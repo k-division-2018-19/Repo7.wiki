@@ -77,5 +77,5 @@
 |5|Safety|+|It holds the object with the help of grippers that holds the object firmly.|
 | |Stable|0|It has wide base so it is stable.|
 | |Constructing a firm castle|--|It won't be able to build castle of big height and can disturb the blocks while placing another block.|
-| |portability|-|It has caterpillar mechanism for moving which slow and weight would be bit high .|
+| |portability|-|It has caterpillar mechanism for moving which is slow and weight would be bit high .|
 ||User friendly|--|it don't have 360 rotation and controlling the caterpillar track and gripper is quite difficult.|
