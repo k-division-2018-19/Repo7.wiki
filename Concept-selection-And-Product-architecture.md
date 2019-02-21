@@ -22,7 +22,7 @@
 ![img_20190219_113404](https://user-images.githubusercontent.com/47112955/52999747-998fae80-344c-11e9-8b0d-3d550eb870dc.jpg)<br>
 # **Identified & Prioritized Objectives**
 1.Safety<br>
-2.Safety<br>
+2.Stable<br>
 3.constructing firm castle<br>
 4.Portability<br>
 5.user friendly<br>
@@ -30,42 +30,52 @@
 # **Weightage for stated objectives**<br>
 |Objectives|Weightage|
 |----------|---------|
-|Safety|8|
-|Stable|7|
-|constructing firm castle|6|
+|Safety|9|
+|Stable|8|
+|constructing firm castle|7|
 |Portability|5|
 |user friendly|4|
 
 # PUGH Chart
-|Objectives|Design 1|Design 2|Design 3|Design 4|Design 5
-|----------|--------|--------|--------|--------|
-|Safety    |+      |+       |-       |Datum   |
-|Stable|-   |+       |++       |Datum|
-|construct a firm castle  |+      |      --|+       |Datum   |
-|portability   |+      |--      |+        |
-|User Friendly |       |         |         |
-|+ score    |24     |14       |20      |
-|- score    |6      |16       |8       |
-|Total      |18     |-2        |12     |
+|Objectives|Design 1|Design 2|Design 3|Design 4|Design 5|
+|----------|--------|--------|--------|--------|------|
+|Safety    |0      |-       |0       |Datum   |+|
+|Stable|0   |+       |0       |Datum|0|
+|construct a firm castle  |-      |   --|+      |Datum   |--|
+|portability   |0      |-      |+        |Datum|-|
+|User Friendly | -      | -    | -        |Datum|--|
+|+ score    |  0   |8      |12      |0|9|
+|- score    |11      |25       |5       |0|27|
+|Total      |-11    | -17     |7     |0|-18|
 
-**The best concept selected is 1.**
+**The best concept selected is 3.**
 
 # Justification 
 |Design Idea no.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Safety|++|It takes the object inside the system & then moves it to required bin.|
-| |Portability|-|It requires a support for system to be placed.|
-| |Power|+|It contains only a few mechanisms which does not need much power.|
-| |Cost|+|It is cost effective as it requires parts that are easy to make and available.|
+|1|Safety|0|It holds the object with the help of vacuum suction method that holds the object firmly.|
+| |Stable|0|It is freely standable doesn't need any support |
+| |Constructing a firm castle|-|Placing the blocks and maintaining the timing would be difficult.|
+| |portability|0|since it is of moderate weight and comes with wheels ,it is portable|
+||User friendly|-|Controlling  the robot would be difficult|
 | | | | |
 | | | | |
-|2|Safety|+|It holds the object with the help of grippers that holds the object firmly.|
-| |Portability|+|It can be moved easily with the help of pulley system.|
-| |Power|--|It requires a lot of power to run, as many motors are involved in running the system.|
-| |Cost|--|It is not cost effective as it consists of lot of different structures for support and movements.|
+|2|Safety|-|The system is not safe as objects may slide & fall from the holder while moving.|
+| |Stable|+|It doesn't require any support for system to be placed.|
+| |Constructing a firm castle|--|Placing the blocks is difficult and it may also disturb the already placed blocks|
+| |portability|-|It has big body and fork lift mechanism so it won't be easy take it another place.|
+||User friendly|-|Controlling  the robot would be difficult as it can't place the blocks properly|
 | | | | |
 | | | | |
-|3|Safety|-|The system is not safe as objects may slide & fall from the holder while moving.|
-| |Portability|++|The system can be easily moved with the help of only wheels.|
-| |Power|+|It consumes less power as the system runs with only few motors & systems.|
-| |Cost|+|It is cost effective as it requires only few parts for its manufacturing.|
+|3|Safety|0|It holds the object with the help of grippers that holds the object firmly.|
+| |Stable|0|It is freely standable doesn't need any support|
+| |Constructing a firm castle|+|Since it comes with grippers it would be easy to hold the blocks and place the blocks.|
+| |portability|+|since it is of moderate weight and comes with wheels ,it is portable|
+||User friendly|-|control the gripper the arm would be difficult.|
+| | | | |
+| | | | |
+|5|Safety|+|It holds the object with the help of grippers that holds the object firmly.|
+| |Stable|0|It has wide base so it is stable.|
+| |Constructing a firm castle|--|It won't be able to build castle of big height and can disturb the blocks while placing another block.|
+| |portability|-|It has caterpillar mechanism for moving which slow and weight would be bit high .|
+||User friendly|--|it don't have 360 rotation and controlling the caterpillar track and gripper is quite difficult.|
