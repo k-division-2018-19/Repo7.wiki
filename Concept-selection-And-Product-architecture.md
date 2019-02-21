@@ -83,4 +83,4 @@
 
 
 
-![Clustering](https://user-images.githubusercontent.com/47082801/53184129-846c7880-3622-11e9-8ab9-ca6bb8f166aa.pngv)
+![Clustering](https://user-images.githubusercontent.com/47082801/53184129-846c7880-3622-11e9-8ab9-ca6bb8f166aa.png)
