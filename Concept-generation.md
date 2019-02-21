@@ -24,9 +24,8 @@
 |Switching OFF the power button|Stop taking power supply|
 |                              |Indication|<br><br>
 ### Functional Tree<br>
-![screenshot 28](https://user-images.githubusercontent.com/47112955/52914749-2bcf6f80-32f2-11e9-9ac9-c2ddbc7f0e19.png)
-### Glass Box Representation : <br>
-
+![screenshot 28 _li](https://user-images.githubusercontent.com/47112955/53143666-01fe9d00-35bf-11e9-84ae-5efff78c3d46.jpg) <br>
+### Glass box representation<br>
 ![screenshot 38](https://user-images.githubusercontent.com/47112955/53005265-e4172800-3458-11e9-87e2-a6af62e8a1c8.png)
 
 
