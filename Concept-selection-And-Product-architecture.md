@@ -109,3 +109,20 @@
 *Power is required to pick and place the blocks to respective place.
 
 *Power is required for the movement of the parts to pick and place the blocks to build castle. 
+
+2.Sensing Unit
+
+|Sensing Unit|Interactions|Power Unit|Pick & Place Unit|
+|------------|------------|----------|-----------------|
+||Material|No|Yes|
+||Energy|Yes|No|
+||Data|No|Yes|
+||Spatial|No|No|
+
+# Justification
+
+*As the sensor sense the object the system picks & places the block.
+
+*Power is supported to sensing unit for its working.
+
+*Proper data input is provided from sensor to pick & place unit.
