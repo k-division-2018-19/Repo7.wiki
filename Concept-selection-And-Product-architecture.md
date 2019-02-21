@@ -92,3 +92,15 @@
 2. Sensing Unit
 3. Pick & Place Unit
 
+# Interaction Details
+1. Power Unit
+|Power unit|Interactions|Sensing Unit|Pick & Place Unit|
+||Material|No|No|
+||Energy|Yes|Yes|
+||Data|No|No|
+||Spatial|No|Yes|
+
+#Justification
+*There is flow of power to the sensing unit for functioning.
+*Power is required to pick and place the blocks to respective place.
+*Power is required for the movement of the parts to pick and place the blocks to build castle. 
