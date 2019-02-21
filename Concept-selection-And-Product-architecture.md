@@ -103,6 +103,9 @@
 ||Spatial|No|Yes|
 
 #Justification
+
 *There is flow of power to the sensing unit for functioning.
+
 *Power is required to pick and place the blocks to respective place.
+
 *Power is required for the movement of the parts to pick and place the blocks to build castle. 
