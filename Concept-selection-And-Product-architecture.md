@@ -115,31 +115,20 @@ Subsystems with picking and placing involves interactions which is use to activa
 ||Spatial|No|Yes|
 
 # Justification
+Subsystem with Picking unit interacts with Activating unit & placing unit through material interaction. it also involves data interaction which use to assemble blocks correctly. 
 
-*As the sensor sense the object the system picks & places the block.
-
-*Power is supported to sensing unit for its working.
-
-*Proper data input is provided from sensor to pick & place unit.
 
 3.Placing unit
 
-|Placing Unit | Interactions| Power Unit| Picking Unit|
-|------------------|-------------|-----------|-------------|
+|Placing Unit | Interactions| Activating Unit| Picking Unit|
+|-------------|-------------|-----------|-------------|
 ||Material|No|Yes|
-||Energy|Yes|Yes|
+||Energy|No|Yes|
 ||Data|No|Yes|
 ||spatial|No|No|
 
 # Justification:
-
-*As the sensor sense the object the pick & place unit picks it to required area.
-
-*As the system begins to start it acquires power requirement from power supply unit.
-
-*Power supply is needed for both pick & place unit and sensing unit to operate.
-
-*Data is sent from sensing unit to system.
+subsystem with Activating unit & picking unit interacts with placing unit through material energy data interaction to build a firm castle.
 
 # FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
