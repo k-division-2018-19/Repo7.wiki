@@ -146,6 +146,8 @@
 
 *Data is sent from sensing unit to system.
 
-# FUNCTIONAL TREE VS COMPONENT HIERARCHY
+# COMPONENT HIERARCHY<br>
+![screenshot 40](https://user-images.githubusercontent.com/47112955/53226406-e8358680-36a0-11e9-8633-de3937df7fc6.png)
+
 
 # FUNCTIONAL TREE
