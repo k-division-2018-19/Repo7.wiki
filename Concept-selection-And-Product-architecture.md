@@ -88,36 +88,31 @@
 
 
 # Identified Sub Systems
-1. Power Unit
-2. Sensing Unit
-3. Pick & Place Unit
+1. Activating unit
+2. Picking Unit
+3. Placing Unit
 
 # Interaction Details
-1. Power Unit
+1. Activating Unit
 
-|Power unit|Interactions|Sensing Unit|Pick & Place Unit|
+|Activating Unit| Interactions| Picking Unit| Placing Unit|
 |----------|------------|------------|-----------------|
 ||Material|No|No|
 ||Energy|Yes|Yes|
-||Data|No|No|
+||Data|Yes|Yes|
 ||Spatial|No|Yes|
 
 # Justification
+Subsystems with picking and placing involves interactions which is use to activate the device and use to move the object. it also involves data interaction to assemble blocks correctly. spatial interaction helps to place the block with right order.
 
-*There is flow of power to the sensing unit for functioning.
+2.Pinking Unit
 
-*Power is required to pick and place the blocks to respective place.
-
-*Power is required for the movement of the parts to pick and place the blocks to build castle. 
-
-2.Sensing Unit
-
-|Sensing Unit|Interactions|Power Unit|Pick & Place Unit|
+|Picking Unit| Interactions| Activating Unit|Placing Unit| 
 |------------|------------|----------|-----------------|
 ||Material|No|Yes|
-||Energy|Yes|No|
-||Data|No|Yes|
-||Spatial|No|No|
+||Energy|No|No|
+||Data|Yes|Yes|
+||Spatial|No|Yes|
 
 # Justification
 
@@ -127,9 +122,9 @@
 
 *Proper data input is provided from sensor to pick & place unit.
 
-3.Pick & Place unit
+3.Placing unit
 
-|Pick & Place Unit | Interactions| Power Unit| Sensing Unit|
+|Placing Unit | Interactions| Power Unit| Picking Unit|
 |------------------|-------------|-----------|-------------|
 ||Material|No|Yes|
 ||Energy|Yes|Yes|
@@ -146,8 +141,6 @@
 
 *Data is sent from sensing unit to system.
 
-# COMPONENT HIERARCHY<br>
-![screenshot 40](https://user-images.githubusercontent.com/47112955/53226406-e8358680-36a0-11e9-8633-de3937df7fc6.png)
-
+# FUNCTIONAL TREE VS COMPONENT HIERARCHY
 
 # FUNCTIONAL TREE
