@@ -130,7 +130,6 @@ Subsystem with Picking unit interacts with Activating unit & placing unit throug
 # Justification:
 subsystem with Activating unit & picking unit interacts with placing unit through material energy data interaction to build a firm castle.
 
-# FUNCTIONAL TREE<br>
+## Component hierarchy <br>
 ![screenshot 40](https://user-images.githubusercontent.com/47112955/53226406-e8358680-36a0-11e9-8633-de3937df7fc6.png)
 
-# FUNCTIONAL TREE
