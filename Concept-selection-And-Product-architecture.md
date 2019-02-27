@@ -83,7 +83,7 @@
 
 
 
-![Clustering](https://user-images.githubusercontent.com/47082801/53227784-482e2c00-36a5-11e9-85e3-5ddf462b0782.png)
+![Clustering](https:https://user-images.githubusercontent.com/47082801/53511537-acf2e780-3ae6-11e9-9aae-3b4ea5eeae6d.png)
 
 
 
