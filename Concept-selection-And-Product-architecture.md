@@ -1,4 +1,4 @@
-https://user-images.githubusercontent.com/47082801/53579865-66fa5a00-3ba0-11e9-950a-b2a0c8aa587f.png# Concept selection<br><br>
+
 ### Design idea 1
 
 ![whatsapp image 2019-02-19 at 3 19 29 pm](https://user-images.githubusercontent.com/47112955/53143748-61f54380-35bf-11e9-8d76-54a65d795371.jpeg)
