@@ -93,40 +93,50 @@
 # Interaction Details
 1. Activating Unit
 
-|Activating Unit| Interactions| Picking Unit| Placing Unit|
-|----------|------------|------------|-----------------|
-||Material|No|No|
-||Energy|Yes|Yes|
-||Data|Yes|Yes|
-||Spatial|No|Yes|
+|Activating Unit| Interactions| Picking Unit|Moving Unit| Placing Unit|
+|---------------|-------------|-------------|-----------|-------------|
+||Material| | |
+||Energy| | |
+||Data| | |
+||Spatial| | |
 
 # Justification
-Subsystems with picking and placing involves interactions which is use to activate the device and use to move the object. it also involves data interaction to assemble blocks correctly. spatial interaction helps to place the block with right order.
+
 
 2.Pinking Unit
 
-|Picking Unit| Interactions| Activating Unit|Placing Unit| 
-|------------|------------|----------|-----------------|
-||Material|No|Yes|
-||Energy|No|No|
-||Data|Yes|Yes|
-||Spatial|No|Yes|
+|Picking Unit| Interactions| Activating Unit|Moving Unit|Placing Unit| 
+|------------|-------------|----------------|-----------|------------|
+||Material| | |
+||Energy| | |
+||Data| | |
+||Spatial| | |
 
 # Justification
-Subsystem with Picking unit interacts with Activating unit & placing unit through material interaction. it also involves data interaction which use to assemble blocks correctly. 
 
 
-3.Placing unit
 
-|Placing Unit | Interactions| Activating Unit| Picking Unit|
-|-------------|-------------|-----------|-------------|
-||Material|No|Yes|
-||Energy|No|Yes|
-||Data|No|Yes|
-||spatial|No|No|
+3.Moving unit
+
+|Moving Unit | Interactions| Activating Unit| Picking Unit| Placing Unit|
+|------------|-------------|----------------|-------------|-------------|
+||Material| | |
+||Energy| | |
+||Data| | |
+||spatial| | |
 
 # Justification:
-subsystem with Activating unit & picking unit interacts with placing unit through material energy data interaction to build a firm castle.
+
+4.Placing unit
+
+|Placing Unit| Interactions| Activating Unit| Picking Unit| Moving Unit|
+|------------|-------------|----------------|-------------|------------|
+||Material| | |
+||Energy| | |
+||Data| | |
+||spatial| | |
+# Justification:
+
 
 ## Component hierarchy <br>
 ![screenshot 40](https://user-images.githubusercontent.com/47112955/53226406-e8358680-36a0-11e9-8633-de3937df7fc6.png)
