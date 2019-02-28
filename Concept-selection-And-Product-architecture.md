@@ -87,7 +87,8 @@
 # Identified Sub Systems
 1. Activating unit
 2. Picking Unit
-3. Placing Unit
+3. Moving Unit
+4. Placing Unit
 
 # Interaction Details
 1. Activating Unit
