@@ -82,7 +82,7 @@
 
 
 
-
+#clustering#
 ![clustering](https://user-images.githubusercontent.com/47082801/53579865-66fa5a00-3ba0-11e9-950a-b2a0c8aa587f.png)
 # Identified Sub Systems
 1. Activating unit
