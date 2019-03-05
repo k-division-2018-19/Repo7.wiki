@@ -1,25 +1,5 @@
 
-### Design idea 1
 
-![whatsapp image 2019-02-19 at 3 19 29 pm](https://user-images.githubusercontent.com/47112955/53143748-61f54380-35bf-11e9-8d76-54a65d795371.jpeg)
-
-### Design idea 2
-![img_20190219_113413](https://user-images.githubusercontent.com/47112955/52999869-ef645680-344c-11e9-957e-7e9862726bd5.jpg)
-
-
-
-### Design idea 3
-
-![img_20190219_113421](https://user-images.githubusercontent.com/47112955/52999965-32262e80-344d-11e9-830b-30fe700e7329.jpg)
-
-
-
-### Design idea 4
-![img20190221191335](https://user-images.githubusercontent.com/47112955/53173842-790f5200-360e-11e9-80a6-83d4bd1ab8a0.jpg)
-
-### Design idea 5
-
-![img_20190219_113404](https://user-images.githubusercontent.com/47112955/52999747-998fae80-344c-11e9-8b0d-3d550eb870dc.jpg)<br>
 # **Identified & Prioritized Objectives**
 1.Safety<br>
 2.Stable<br>
@@ -48,7 +28,8 @@
 |- score    |11      |25       |5       |0|27|
 |Total      |-11    | -17     |7     |0|-18|
 
-**The best concept selected is 3.**
+**The best concept selected is 3.**<br>
+![img_20190219_113421](https://user-images.githubusercontent.com/47112955/52999965-32262e80-344d-11e9-830b-30fe700e7329.jpg)
 
 # Justification 
 |Design Idea no.|Objective|Score given|Justification|
@@ -136,8 +117,8 @@
 ||Data| | |
 ||spatial| | |
 # Justification:
-
-
+# Functional Tree<br>
+![screenshot 28 _li](https://user-images.githubusercontent.com/47112955/53143666-01fe9d00-35bf-11e9-84ae-5efff78c3d46.jpg) <br>
 ## Component hierarchy <br>
 ![screenshot 40](https://user-images.githubusercontent.com/47112955/53226406-e8358680-36a0-11e9-8633-de3937df7fc6.png)
 
