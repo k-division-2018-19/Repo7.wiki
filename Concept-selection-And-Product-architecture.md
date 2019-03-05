@@ -76,10 +76,10 @@
 
 |Activating Unit| Interactions| Picking Unit|Moving Unit| Placing Unit|
 |---------------|-------------|-------------|-----------|-------------|
-||Material| | |
-||Energy| | |
-||Data| | |
-||Spatial| | |
+||Material|No |No |No
+||Energy| Yes|Yes |Yes
+||Data| Yes| Yes|Yes
+||Spatial| No| No|No
 
 # Justification
 
@@ -88,10 +88,10 @@
 
 |Picking Unit| Interactions| Activating Unit|Moving Unit|Placing Unit| 
 |------------|-------------|----------------|-----------|------------|
-||Material| | |
-||Energy| | |
-||Data| | |
-||Spatial| | |
+||Material| No| No|Yes
+||Energy| No| Yes|Yes
+||Data|No | No|No
+||Spatial| No|No |Yes
 
 # Justification
 
@@ -101,10 +101,10 @@
 
 |Moving Unit | Interactions| Activating Unit| Picking Unit| Placing Unit|
 |------------|-------------|----------------|-------------|-------------|
-||Material| | |
-||Energy| | |
-||Data| | |
-||spatial| | |
+||Material| No| No|No
+||Energy|No |No |Yes
+||Data| No|No|No
+||spatial| No| No|No
 
 # Justification:
 
@@ -112,10 +112,10 @@
 
 |Placing Unit| Interactions| Activating Unit| Picking Unit| Moving Unit|
 |------------|-------------|----------------|-------------|------------|
-||Material| | |
-||Energy| | |
-||Data| | |
-||spatial| | |
+||Material|No |No |No
+||Energy| No| No|No
+||Data| Yes| No|No
+||spatial| No| Yes|No
 # Justification:
 # Functional Tree<br>
 ![screenshot 28 _li](https://user-images.githubusercontent.com/47112955/53143666-01fe9d00-35bf-11e9-84ae-5efff78c3d46.jpg) <br>
