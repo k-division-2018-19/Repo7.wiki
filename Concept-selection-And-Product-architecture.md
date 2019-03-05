@@ -119,6 +119,6 @@
 # Justification:
 # Functional Tree<br>
 ![screenshot 28 _li](https://user-images.githubusercontent.com/47112955/53143666-01fe9d00-35bf-11e9-84ae-5efff78c3d46.jpg) <br>
-## Component hierarchy <br>
-![screenshot 40](https://user-images.githubusercontent.com/47112955/53226406-e8358680-36a0-11e9-8633-de3937df7fc6.png)
+# Component hierarchy <br>
+![screenshot 43](https://user-images.githubusercontent.com/47112955/53785288-fce60a00-3f3d-11e9-957a-9ca9cb3ee21f.png)
 
