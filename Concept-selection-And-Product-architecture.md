@@ -107,7 +107,7 @@ subsystem activating unit involves energy interaction that is electrical energy 
 ||spatial| No| No|No
 
 # Justification:
-
+subsystem moving unit involves energy interaction in the form of electrical energy and mechanical energy.
 4.Placing unit
 
 |Placing Unit| Interactions| Activating Unit| Picking Unit| Moving Unit|
