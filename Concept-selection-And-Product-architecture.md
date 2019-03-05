@@ -82,7 +82,7 @@
 ||Spatial| No| No|No
 
 # Justification
-
+subsystem activating unit involves energy interaction that is electrical energy is required to get activate, pick, move& place the block to build firm castle. subsystem also involves data interaction in the form of signals.
 
 2.Pinking Unit
 
