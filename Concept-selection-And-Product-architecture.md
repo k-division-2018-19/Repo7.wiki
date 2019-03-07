@@ -66,10 +66,10 @@
 # clustering
 ![clustering](https://user-images.githubusercontent.com/47082801/53579865-66fa5a00-3ba0-11e9-950a-b2a0c8aa587f.png)
 # Identified Sub Systems
-1. Activating unit
-2. Picking Unit
-3. Moving Unit
-4. Placing Unit
+1. Activating unit - Nikhil Poojari
+2. Picking Unit - Praveen Desai
+3. Moving Unit - Praveen Naik
+4. Placing Unit - Prajna 
 
 # Interaction Details
 1. Activating Unit
