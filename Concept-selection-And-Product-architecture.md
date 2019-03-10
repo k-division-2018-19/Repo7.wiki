@@ -94,7 +94,7 @@ subsystem activating unit involves energy interaction that is electrical energy 
 ||Spatial| No|No |Yes
 
 # Justification
-
+subsystem involves energy interaction in the form of electrical and mechanical energy and also involves material and spatial interaction. 
 
 
 3.Moving unit
@@ -118,6 +118,7 @@ subsystem moving unit involves energy interaction in the form of electrical ener
 ||Data| Yes| No|No
 ||spatial| No| Yes|No
 # Justification:
+subsystem involves data interaction in the form of signals and also includes spatial interaction.
 # Functional Tree<br>
 ![screenshot 28 _li](https://user-images.githubusercontent.com/47112955/53143666-01fe9d00-35bf-11e9-84ae-5efff78c3d46.jpg) <br>
 # Component hierarchy <br>
