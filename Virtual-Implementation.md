@@ -4,7 +4,7 @@
 # BILL OF MATERIALS(BOM)
 
 # FLOW CHART
-![Flow chart](https://github.com/k-division-2018-19/Repo7/issues/2#issue-421201797)
+![flowchart](https://user-images.githubusercontent.com/47082801/54385434-9ccd3180-46bc-11e9-9049-9b2140c96479.png)
 
 
 # CIRCUIT DIAGRAM
