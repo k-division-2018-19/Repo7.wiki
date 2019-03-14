@@ -8,3 +8,4 @@
 
 
 # CIRCUIT DIAGRAM
+![circuit diagram](https://user-images.githubusercontent.com/47082801/54387086-81fcbc00-46c0-11e9-8f42-dbb1197cfefd.jpg)
