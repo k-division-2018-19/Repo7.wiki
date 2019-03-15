@@ -4,7 +4,7 @@
 # BILL OF MATERIALS(BOM)
 
 # FLOW CHART
-![flowchart](https://user-images.githubusercontent.com/47082801/54385434-9ccd3180-46bc-11e9-9049-9b2140c96479.png)
+![flowchart]![](https://user-images.githubusercontent.com/47082801/54414856-835dd100-4720-11e9-9f30-cb3518b36d8c.png)
 
 
 # CIRCUIT DIAGRAM
