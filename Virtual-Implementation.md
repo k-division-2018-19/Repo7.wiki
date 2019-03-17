@@ -11,7 +11,7 @@
 
                
 # FLOW CHART
-![flowchart]![](https://user-images.githubusercontent.com/47082801/54415268-cc625500-4721-11e9-96f1-596daa536dfe.png)
+![flow chart](https://user-images.githubusercontent.com/47082801/54494172-86fa7f00-48fd-11e9-9b81-609e7d3d626f.png)
 
 # CIRCUIT DIAGRAM
 ![circuit diagram](https://user-images.githubusercontent.com/47082801/54387086-81fcbc00-46c0-11e9-8f42-dbb1197cfefd.jpg)
