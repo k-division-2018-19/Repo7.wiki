@@ -18,6 +18,8 @@
 ### Circuit Diagram <br>
 
 ![Screenshot (53)](https://user-images.githubusercontent.com/42519447/54541679-60e9e300-49c0-11e9-8423-9f32505d9d13.png)
+### Flow Chart<br>
+![Screenshot (7)](https://user-images.githubusercontent.com/42519447/54541858-ba521200-49c0-11e9-9af2-ea8ab0402827.png)
 # SUBSYSTEM-4: PLACING UNIT
 3-D MODEL
 
