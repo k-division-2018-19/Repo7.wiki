@@ -2,8 +2,8 @@
 ### Circuit Diagram<br>
 
 ![Screenshot (5)](https://user-images.githubusercontent.com/42519447/54545699-2d12bb80-49c8-11e9-928b-64288325261e.png)
-
-
+### Flow Chart
+![Screenshot_(6) 1](https://user-images.githubusercontent.com/42519447/54553395-1c6a4180-49d8-11e9-896f-b0a6c0f0977c.png)
 
 
 # SUBSYSTEM 2 : Moving Unit<br>
@@ -28,6 +28,13 @@
 ![Screenshot (53)](https://user-images.githubusercontent.com/42519447/54541679-60e9e300-49c0-11e9-8423-9f32505d9d13.png)
 ### Flow Chart<br>
 ![Screenshot (7)](https://user-images.githubusercontent.com/42519447/54541858-ba521200-49c0-11e9-9af2-ea8ab0402827.png)
+# SUBSYSTEM 3 : Picking Unit<br>
+
+### Circuit Diagram<br>
+![IMG-20190318-WA0017](https://user-images.githubusercontent.com/42519447/54553112-80d8d100-49d7-11e9-8d7c-2dcb20015a8b.jpg)
+### Flow Chart
+![Screenshot (56)](https://user-images.githubusercontent.com/42519447/54553088-73bbe200-49d7-11e9-94aa-4e7a0e8cc659.png)
+
 # SUBSYSTEM-4: PLACING UNIT
 3-D MODEL
 
