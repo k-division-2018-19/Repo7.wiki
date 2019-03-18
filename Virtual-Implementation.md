@@ -37,6 +37,7 @@
 
 # SUBSYSTEM-4: PLACING UNIT
 3-D MODEL
+![3dmodel](https://user-images.githubusercontent.com/47082801/54554516-9d2a3d00-49da-11e9-95c6-f9f82049b594.png)
 
 # BILL OF MATERIALS(BOM)
 |Sl no|Part name| Material with which part is made up of| Description about part| Quantity required| Fabrication process if needed|
