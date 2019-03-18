@@ -17,7 +17,7 @@
 |12|Wheels| plastic |d=6cm|4|--|
 ### Circuit Diagram <br>
 
-
+![Screenshot (53)](https://user-images.githubusercontent.com/42519447/54541679-60e9e300-49c0-11e9-8423-9f32505d9d13.png)
 # SUBSYSTEM-4: PLACING UNIT
 3-D MODEL
 
