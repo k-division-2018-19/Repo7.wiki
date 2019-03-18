@@ -1,3 +1,23 @@
+# SUBSYSTEM 2 : Moving Unit<br>
+### Bill of materials
+
+|Sl.No|Part name|Material with which the the part is made of|Description about the part|Quantity required|Fabrication process if needed|
+|-----|---------|-------------------------------------------|--------------------------|-----------------|-----------------------------------|
+|1|Base|Acrylic sheet|18cm * 16cm * 4mm|1|Drilling|
+|2|Sleeves|Polythene|d=5mm|2|--|
+|3|Motor clamp|Steel alloy|--|4|--|
+|4|DC geared motor|--|12V,10rpm|2|--|
+|5|Washers|Steel alloy|d=5mm|10|--|
+|6|L-Clamp|Steel alloy|Tough|10|Bending|
+|7|Bolts|Steel alloy|d=4mm,75mm|15|--|
+|8|Nuts|Steel alloy|d=4mm|4|--|
+|90|Bolts|Steel alloy|d=5mm,25mm|10|--|
+|10|Nuts|Steel alloy|d=5mm|12|--|
+|11|Bolts|Steel alloy|d=5mm,75mm|2|--|
+|12|Wheels| plastic |d=6cm|4|--|
+### Circuit Diagram <br>
+
+
 # SUBSYSTEM-4: PLACING UNIT
 3-D MODEL
 
