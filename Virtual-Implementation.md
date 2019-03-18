@@ -1,3 +1,11 @@
+# SUBSYSTEM 1: Activation unit<br>
+### Circuit Diagram<br>
+
+![Screenshot (5)](https://user-images.githubusercontent.com/42519447/54545699-2d12bb80-49c8-11e9-928b-64288325261e.png)
+
+
+
+
 # SUBSYSTEM 2 : Moving Unit<br>
 ### Bill of materials
 
