@@ -8,8 +8,16 @@
 ### 3D Modelling: 
 ![activ](https://user-images.githubusercontent.com/42519447/54585007-ead89100-4a3e-11e9-9e53-4dc4374a34b2.jpg)
 # SUBSYSTEM 2 : Moving Unit<br>
-### Bill of materials
 
+### 3D Modelling: 
+![Screenshot (25)](https://user-images.githubusercontent.com/42519447/54546765-61877700-49ca-11e9-9cc1-91fc30c7fc23.png)
+
+### Circuit Diagram <br>
+
+![Screenshot (53)](https://user-images.githubusercontent.com/42519447/54541679-60e9e300-49c0-11e9-8423-9f32505d9d13.png)
+### Flow Chart<br>
+![Screenshot (7)](https://user-images.githubusercontent.com/42519447/54541858-ba521200-49c0-11e9-9af2-ea8ab0402827.png)
+### Bill of material :
 |Sl.No|Part name|Material with which the the part is made of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---------|-------------------------------------------|--------------------------|-----------------|-----------------------------------|
 |1|Base|Acrylic sheet|18cm * 16cm * 4mm|1|Drilling|
@@ -24,11 +32,11 @@
 |10|Nuts|Steel alloy|d=5mm|12|--|
 |11|Bolts|Steel alloy|d=5mm,75mm|2|--|
 |12|Wheels| plastic |d=6cm|4|--|
-### Circuit Diagram <br>
-
-![Screenshot (53)](https://user-images.githubusercontent.com/42519447/54541679-60e9e300-49c0-11e9-8423-9f32505d9d13.png)
-### Flow Chart<br>
-![Screenshot (7)](https://user-images.githubusercontent.com/42519447/54541858-ba521200-49c0-11e9-9af2-ea8ab0402827.png)
+|13|Blue tooth module (hc-05)|--||1|
+|14|Red Basic LED |--|-- |1|
+|15|2 channel Relay| --|--|2|
+|16|Servo Motor |--|--|1|
+|17|Arduino Mega 2560|--|--|1|
 # SUBSYSTEM 3 : Picking Unit<br>
 
 ### Circuit Diagram<br>
