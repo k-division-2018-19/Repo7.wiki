@@ -54,7 +54,7 @@
 |1|Micro controller|         | Arduino mega AT2560| 1 |  | 
 |2|DC geared motor|    | 30rpm | 2| | 
 |3|Stepper motor||28BYJ48|1| |
-|4|Robotic arm| Acrylic sheet| 120mm*2mm, 90mm*2mm, d=60mm|4||
+|4|Robotic arm| Acrylic sheet| 120mm * 2mm, 90mm * 2mm, d=60mm|4||
 |5|Nuts| Steel alloy||12||
 |6|Bolts| Steel alloy||12||
 |7|LED lights|| Blinking LED| 1||
