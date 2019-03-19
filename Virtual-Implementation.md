@@ -36,7 +36,7 @@
 |14|Red Basic LED |--|-- |1|
 |15|2 channel Relay| --|--|2|
 |16|Servo Motor |--|--|1|
-|17|Arduino Mega 2560|--|--|1|
+
 # SUBSYSTEM 3 : Picking Unit<br>
 
 ### Circuit Diagram<br>
