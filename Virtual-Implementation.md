@@ -66,4 +66,5 @@
 ![flow chart](https://user-images.githubusercontent.com/47082801/54550309-c72b3180-49d1-11e9-9afb-9f1a45bda9f4.png)
 
 # CIRCUIT DIAGRAM
-![circuit diagram]![](https://user-images.githubusercontent.com/47082801/54585508-43f4f480-4a40-11e9-96b5-6cb8db1cfeb9.jpg)
+![circuit diagram1](https://user-images.githubusercontent.com/47082801/54586109-0c874780-4a42-11e9-9ba3-094a7e500f4a.jpg)
+
