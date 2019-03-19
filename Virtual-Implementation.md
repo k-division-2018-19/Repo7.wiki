@@ -5,7 +5,8 @@
 ### Flow Chart
 ![Screenshot_(6) 1](https://user-images.githubusercontent.com/42519447/54553395-1c6a4180-49d8-11e9-896f-b0a6c0f0977c.png)
 
-
+### 3D Modelling: 
+![activ](https://user-images.githubusercontent.com/42519447/54585007-ead89100-4a3e-11e9-9e53-4dc4374a34b2.jpg)
 # SUBSYSTEM 2 : Moving Unit<br>
 ### Bill of materials
 
