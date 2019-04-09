@@ -58,7 +58,7 @@
 
 ### Design idea 3
 
-![img_20190219_113421](https://user-images.githubusercontent.com/47112955/52999965-32262e80-344d-11e9-830b-30fe700e7329.jpg)
+![](https://user-images.githubusercontent.com/47082801/55782112-412e7200-5ac9-11e9-91ff-1c5638110ce5.JPG)
 
 
 
