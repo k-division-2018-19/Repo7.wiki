@@ -43,6 +43,8 @@
 ![IMG-20190318-WA0017](https://user-images.githubusercontent.com/42519447/54553112-80d8d100-49d7-11e9-8d7c-2dcb20015a8b.jpg)
 ### Flow Chart
 ![Screenshot (56)](https://user-images.githubusercontent.com/42519447/54553088-73bbe200-49d7-11e9-94aa-4e7a0e8cc659.png)
+### 3D diagram (Gripper)<br>
+![Screenshot (31)](https://user-images.githubusercontent.com/47112955/55804447-ee20e300-5af9-11e9-8a33-7b16d46fb46d.png)
 
 # SUBSYSTEM-4: PLACING UNIT
 3-D MODEL
