@@ -31,7 +31,7 @@
 |7.|20g-70g|
 |8.|Rs.4000|
 |9.|cube or cuboid shape|
-|10.|maximum 18cm|
+|10.|maximum 12cm|
 |11.|maximum 4cm*4cm|
 |12.|Movable|
 |13.|By sound or light or voice|
@@ -69,12 +69,12 @@ Priority among various objectives is set through a technique called Pair-wise Co
 ### 1.3 Identify Constraints
 * Its should lift 20g-80g weight.
 * It should handle the blocks of size maximum 4cm*4cm.
-* The weight of the robot must be between 5-7 kg. 
+* The weight of the robot must be below 5-7 kg. 
 * Robot cost must be below Rs.4000.
-* Robot should build castle upto height 18cm <br><br>
+* Robot should build castle upto height 12cm <br><br>
 
 ### **Revised problem statement:version : 2**<br>
-**Design a castle building robot for an upcoming project competition which is safe and stable ,should build a firm castle , easily operable & also it should be portable.Robot must be able to handle blocks of size 4cm*4cm whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.Robot should build castle upto height 18cm **<br><br>
+**Design a castle building robot for an upcoming project competition which is safe and stable ,should build a firm castle , easily operable & also it should be portable.Robot must be able to handle blocks of size 4cm*4cm whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.Robot should build castle upto height 12cm **<br><br>
  
 ## 1.4 Establish functions
 * The device is manually controlled by the user.
@@ -82,12 +82,10 @@ Priority among various objectives is set through a technique called Pair-wise Co
 * It should have fast average time setup.
 * The robot must lift the blocks.
 * The robot should place blocks according to the users desire.
-* It should turn off automatically when it is not in use.
 * It should sense the obstacles.
-* Notify the user.<br>
+<br>
 
 ### **Revised Problem Statement:**<br>
-**"Design a castle building  robot for an upcoming project competition which is safe and stable ,should build a firm castle , easily operable, and also it should be portable.Robot must be able to handle blocks of size 4cm*4cm whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.Robot should build castle upto height 18cm .The robot should move around easily to build a castle according to user's wish.The building process should be quick and should be controlled manually .The robot must lift the blocks and place it according to the users desire.It should turn off automatically when it is not in use,It should sense the obstacles.
-& Notify the user."**
+**"Design a castle building  robot for an upcoming project competition which is safe and stable ,should build a firm castle , easily operable, and also it should be portable.Robot must be able to handle blocks of size 4cm*4cm whose weight is 20g-70g. The self weight of the robot must be below 7kg and the cost of it should not  exceed Rs.4000.Robot should build castle upto height 18cm .The robot should move around easily to build a castle according to user's wish.The building process should be quick and should be controlled manually .The robot must lift the blocks and place it according to the users desire."**
 
 
