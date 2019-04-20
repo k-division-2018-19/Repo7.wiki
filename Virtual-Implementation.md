@@ -65,7 +65,7 @@
 |10|Base| Acrylic sheet| d=60mm|1||
                
 # FLOW CHART
-![flow chart](https://user-images.githubusercontent.com/47082801/54550309-c72b3180-49d1-11e9-9afb-9f1a45bda9f4.png)
+![](https://user-images.githubusercontent.com/47082801/56459402-9cf1d880-63b0-11e9-88c6-0a17183bb02b.png)
 
 # CIRCUIT DIAGRAM
 ![circuit diagram](https://user-images.githubusercontent.com/47082801/55779481-2527d200-5ac3-11e9-822d-0b185441a601.png)
