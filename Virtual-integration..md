@@ -3,10 +3,10 @@
 ### Flow chart
 ![](https://user-images.githubusercontent.com/47082801/56460344-fbbe4e80-63be-11e9-8e24-8347c01620a9.png)
 
-###Bill of material :
+### Bill of material 
+
 |Sl.no| Part name| Material with which the part is made of| Description about part| Quantity required| Fabrication process if needed|
-|-----|----------|----------------------------------------|-----------------------|------------------|----------------------
----------|
+|-----|----------|----------------------------------------|-----------------------|------------------|-------------------------------------|
 |1|Micro controller|------|------|1|-----|
 |2|DC geared motor|-------| 30 rpm | 2|------|
 |3|wheels|---------|-------| 4|-------|
@@ -25,7 +25,7 @@
 |16|Nylon tube|------|------|1|-----|
 |17|L clamp| steel alloy| (1/2)| 4|------|
 |18|Plastic washer| plastic|-------|  |-----|
-|19|Nuts| steel alloy| M4(60mmm,15mm)| |------|
+|19|Nuts| steel alloy| M4(60mm,15mm)| |------|
 |20|Bolts| steel alloy| M4(60mm,15mm)|  |-------|
 |21|Red basic LED|-----|--------|2|-------|
 
