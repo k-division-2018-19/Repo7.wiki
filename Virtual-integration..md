@@ -9,7 +9,7 @@
 
 |Sl.no| Part name| Material with which the part is made of| Description about part| Quantity required| Fabrication process if needed|
 |-----|----------|----------------------------------------|-----------------------|------------------|-------------------------------------|
-|1|Micro controller|------|------|1|-----|
+|1|Micro controller|------| Arduino mega AT2560|1|-----|
 |2|DC geared motor|-------| 30 rpm | 2|------|
 |3|wheels|-------|-------| 4|-------|
 |4|Bluetooth module|-------| HC-05|1|------|
