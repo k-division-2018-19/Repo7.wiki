@@ -1,7 +1,9 @@
-
+### Model
 
 ### Flow chart
 ![](https://user-images.githubusercontent.com/47082801/56460344-fbbe4e80-63be-11e9-8e24-8347c01620a9.png)
+
+### Circuit diagram
 
 ### Bill of material 
 
@@ -9,15 +11,15 @@
 |-----|----------|----------------------------------------|-----------------------|------------------|-------------------------------------|
 |1|Micro controller|------|------|1|-----|
 |2|DC geared motor|-------| 30 rpm | 2|------|
-|3|wheels|---------|-------| 4|-------|
+|3|wheels|-------|-------| 4|-------|
 |4|Bluetooth module|-------| HC-05|1|------|
 |5|2channel relay|------|-------|2|------|
-|6|Servo motor|-------|toy servo| 1|-----|
-|7|Servo motor|--------| MG 995| 1|------|
-|8|Breadboard|---------|--------|1|-------|
-|9|Foam sheet|---------|  |1|  |
+|6|Servo motor|------|toy servo| 1|-----|
+|7|Servo motor|------| MG 995| 1|------|
+|8|Breadboard|------|--------|1|-------|
+|9|Foam sheet|-------|  |1|  |
 |10|Motor clamp| steel alloy|----| 4|-----|
-|11|Nuts| steeel alloy| M3(20mm,15mm)|  |-----|
+|11|Nuts| steel alloy| M3(20mm,15mm)|  |-----|
 |12|Bolts| steel alloy| M3(20mm,15mm)| |----|
 |13|Washer| |3mm| |-----|
 |14|connecting wires|-----|----| |-----|
