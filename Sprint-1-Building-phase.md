@@ -5,7 +5,7 @@
 3. Placing unit(robotic arm)
 
 # Sprint 1
-## 1. Activating & Moving unit
+# Sub system Name- Activating & Moving unit
 
 ### Fabrication plan
 
@@ -13,4 +13,4 @@
 
 ### Program
 
-### model
+### sub system photo
