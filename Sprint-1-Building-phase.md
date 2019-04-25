@@ -6,3 +6,11 @@
 
 # Sprint 1
 ## 1. Activating & Moving unit
+
+### Fabrication plan
+
+### Interaction aspect details
+
+### Program
+
+### model
