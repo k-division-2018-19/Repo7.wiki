@@ -65,6 +65,6 @@
 ### Design idea 4
 ![img20190221191335](https://user-images.githubusercontent.com/47112955/53173842-790f5200-360e-11e9-80a6-83d4bd1ab8a0.jpg)
 
-### Design idea 5
+### Design idea 4
 
 ![whatsapp image 2019-02-19 at 3 19 29 pm](https://user-images.githubusercontent.com/47112955/53143748-61f54380-35bf-11e9-8d76-54a65d795371.jpeg)
