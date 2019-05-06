@@ -7,6 +7,7 @@
 ![](https://user-images.githubusercontent.com/47082801/56460344-fbbe4e80-63be-11e9-8e24-8347c01620a9.png)
 
 ### Circuit diagram
+![Screenshot (60)](https://user-images.githubusercontent.com/47112955/57223113-91461900-7022-11e9-96e8-bb897b63d151.png)
 
 ### Bill of material 
 
