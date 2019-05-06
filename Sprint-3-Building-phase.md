@@ -4,6 +4,9 @@
 sprint 3 includes the fabrication of acrylic sheet through Lazer cutting. firstly two stands are made which is supported by 4 Lclamps(1/2) this is attached to arm. where holes are drilled and fixed through nuts and bolts at specific distance. A servo motor (MG995) is attached to the arm this movement is controlled by app.  
 
 ### Interaction aspect
+1. Material Interaction:
+2. Energy Interaction:
+3. Data interaction:
 
 ### Program<br>
 #include<Servo.h><br>
