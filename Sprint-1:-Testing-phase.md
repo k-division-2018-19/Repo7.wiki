@@ -8,3 +8,6 @@
 |stop| press stop button| switch on the bot| Bot should stop| Bot stops| Pass| 
 
 ### Result: Working
+
+## Build app
+![](https://user-images.githubusercontent.com/47082801/57247414-67f6ae80-705d-11e9-875f-0b2502753862.JPG)
