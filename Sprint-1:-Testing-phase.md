@@ -5,4 +5,6 @@
 |Backward| press backward button|Switch on the bot|Bot should move backward| Bot moves backward| Pass|
 |Left| Press left button| switch on the bot| Bot should move left|Bot moves left| Pass|
 |Right| Press right button| Switch on the bot| Bot should move right| Bot moves right| Pass|
-|stop| press stop button| switch on the bot| Bot should stop| bot stops| Pass| 
+|stop| press stop button| switch on the bot| Bot should stop| Bot stops| Pass| 
+
+### Result: Working
