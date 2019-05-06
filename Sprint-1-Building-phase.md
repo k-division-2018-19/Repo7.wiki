@@ -107,3 +107,8 @@ void loop() {<br>
 }
 ### sub system photo
 ![](https://user-images.githubusercontent.com/47082801/56757387-afee1980-67b1-11e9-95af-c41d7653808d.JPG)
+              Fig.1:Subsystem 2: Moving unit
+
+
+![](https://user-images.githubusercontent.com/47082801/57247946-ce300100-705e-11e9-99ad-d65c6190c6fa.JPG)
+             Fig.2:Subsystem 1: Activation unit
