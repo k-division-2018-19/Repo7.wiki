@@ -5,7 +5,46 @@ sprint 3 includes the fabrication of acrylic sheet through Lazer cutting. firstl
 
 ### Interaction aspect
 
-### Program
+### Program<br>
+#include<Servo.h><br>
+int pos2=90;<br>
+Servo sb;<br>
+void setup() {<br>
+  // put your setup code here, to run once:<br>
+  Serial.begin(9600);<br>
+  sb.attach(4);<br>
+ 
+}<br>
+
+void loop() {<br>
+  // put your main code here, to run repeatedly:<br>
+   char data;<br>
+   data=Serial.read();<br>
+   Serial.println(data);<br>
+   switch(data)<br>
+   {
+   
+    case '6' :
+    
+      
+    pos1=pos1+10;
+    sb.write(pos1);
+    delay(100);
+
+   
+    break;
+    case '7':
+   
+    pos1=pos1-10;
+    sb.write(pos1);
+    delay(100);
+    break;
+  
+   }
+        
+  
+   
+}
 
 ### Sub system photo
 ![](https://user-images.githubusercontent.com/47082801/56914440-c1953100-6ad1-11e9-9003-e1a0594132f3.JPG)
