@@ -1,7 +1,7 @@
 ### 3D Model
 
 ### Model
-![](https://user-images.githubusercontent.com/47082801/56758024-37885800-67b3-11e9-90fa-8a1507e7b6e1.JPG)
+![](https://user-images.githubusercontent.com/47082801/57251101-a2b11480-7066-11e9-9acf-bac63e3bbef7.JPG)
 
 ### Flow chart
 ![](https://user-images.githubusercontent.com/47082801/56460344-fbbe4e80-63be-11e9-8e24-8347c01620a9.png)
