@@ -1,10 +1,9 @@
 
-# Sprint 1
-# Sub system Name- Activating 
+# Sub system Name- Activating Unit
 
 ### Fabrication plan
+ 1. Foam sheet: Cutting and Painting
  
-
 ### Interaction aspect details
 1. Material Interaction:
 2. Energy Interaction:
