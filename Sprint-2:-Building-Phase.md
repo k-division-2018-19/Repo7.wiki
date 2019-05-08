@@ -5,7 +5,9 @@ sprint 2 includes the fabrication of sheet, this is designed as base in our proj
 
 ### Interaction aspect details
 1. Material Interaction:
+components used are Arduino mega 2560, jumper wires for connections, 2 channel relay, 2 geared DC motor(60 rpm), Bluetooth module, L clamp, 
 2. Energy Interaction:
+12v battery gives power supply to the motors , and 5v  supply from the laptop/adapter/power bank is given to the Arduino. The bot can move forward, backward, right, left movement using app. 
 3. Data Interaction:<br>
 The movement of the bot was designed according to the picture in CAD. Bluetooth controlled bot is controlled by using an android mobile phone. Here android phone is used as a transmitting device and Bluetooth module placed in the bot is used as a receiver. Android phone will transmit command using its inbuilt Bluetooth to the bot so that it can move in the required direction like moving forward, reverse, left, right and stop. This bot has 2 DC motors at its rear side. <br><br>The rear side motor is used for driving the car in the forward and backward direction. A Bluetooth module is used to receive the command from android phone and Arduino mega is used for controlling the whole system. A motor driver is connected to Arduino to run the bot.Motor drivers input pins are connected to arduinos digital pin number respectively. Here we have used 2 DC motors to drive the bot in which one motor is connected in output pin of motor driver and another motor is connected. A 6 volt Battery is also used to power the motor driver for driving motors.
 
