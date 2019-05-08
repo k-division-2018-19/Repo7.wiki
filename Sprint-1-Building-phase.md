@@ -6,8 +6,11 @@
  
 ### Interaction aspect details
 1. Material Interaction:
+components are Arduino mega 2560, 2 channel relay(2), 2 DC motors (60 rpm), jumper wires for the connection, bread board, Bluetooth module. 
 2. Energy Interaction:
+12 V battery gives the power supply to the motors, and 5V supply from the laptop/adapter/power bank is given to the Arduino. The bot can stop at any point as we can control the movement of the bot through the app. 
 3. Data Interaction:
+Program is uploaded on Arduino IDE and app created using MIT inventor app through which commands can be given.
 
 ### Program<br>
 void setup() {<br>
