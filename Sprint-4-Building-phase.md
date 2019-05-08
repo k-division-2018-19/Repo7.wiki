@@ -5,8 +5,10 @@ sprint 4 includes the fabrication of acrylic sheet through Lazer cutting. firstl
 
 ### Interaction aspect
 1. Material Interaction:
+Components are Acrylic sheet, nuts, bolts, Servo motor(MG995), Arduino mega 2560. Acrylic sheet is cutted and drilled and fixed with the help of the nuts and bolts.
 2. Energy Interaction:
-3. Data interaction:
+5v power is supplied from battery to the Arduino to the metalic servo. 
+3. Data interaction:Program is uploaded in Arduino IDE and command is provided in MIT inventor app.
 
 ### Program<br>
 #include<Servo.h><br>
