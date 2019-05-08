@@ -4,8 +4,10 @@ sprint 3 includes gripper which is made up of acrylic sheet, then through lazer 
 
 ### Interaction aspect 
 1. Material Interaction:
+Gripper picks the block, materials which are interacting are servo motor(toy servo) and Arduino. components like Acrylic sheet,nuts and bots are used.
 2. Energy Interaction:
-3. Data Interaction:
+Power is supplied from adapter/Battery to the Arduino.
+3. Data Interaction:Program uploaded in Arduino IDE and command provided through MIT inventor app.
 
 ### Program
 
